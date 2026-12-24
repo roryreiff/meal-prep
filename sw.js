@@ -1,4 +1,4 @@
-const CACHE = "mealprep-v23";
+const CACHE = "mealprep-v24";
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
