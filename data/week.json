@@ -1,5 +1,5 @@
 {
- "weekLabel": "Tue Dec 29 cook · Mon Dec 28 – Sun Jan 3",
+ "weekLabel": "Sun Jan 3 cook · Mon Jan 4 – Sun Jan 10, 2027",
  "headcount": 3,
  "household": [
   "Rory",
@@ -10,544 +10,774 @@
   "calories": 600,
   "protein": 45
  },
- "notes": "3 people (Rory, Wendy, Chloe; Ava not counted). Return-from-TN week: checkout Everwell Sevierville Mon Dec 28 (drive home — no Mon home prep). Batch cook Tue Dec 29 (delivery Mon evening or Tue 8–10 AM). Fridge = Tue–Thu meals; Fri onward frozen Tuesday. Tue Dec 29 = car-jar dinner after dance + Wendy's bowl at home; Wed Dec 30 = music class 3:30, easy 25-min wild sockeye; Thu Dec 31 = NYE steak night (easy to swap if going out); Sat Jan 2 = standing night out. Wendy is nursing Ava: generous portions, low-mercury wild sockeye only, no alcohol. Mild with heat on the side for Rory. Quality: all organic; grass-fed/finished beef; air-chilled organic chicken ONLY (Whole Foods); wild-caught seafood; OrgaNICK Corn & Soy Feed Free eggs (Sprouts in-store); Maple Hill grass-fed Greek yogurt (Publix). Bone broth rice; gelatin in beef. Low oil. Named low-cal sides. No cabbage. Macros are estimates.",
+ "notes": "3 people (Rory, Wendy, Chloe; Ava not counted). Batch cook Sunday Jan 3, 2027. Fridge = Mon Jan 4–Wed Jan 6; Thu Jan 7 onward frozen Sunday. Tue Jan 5 = car-jar dinner after dance + Wendy's own meal at home; Wed Jan 6 = music class 3:30 PM, easy wild sockeye; Sat Jan 9 = standing night out. Wendy is nursing Ava: generous portions, low-mercury wild sockeye only, no alcohol. Mild with heat on the side for Rory. Quality: all organic; grass-fed and grass-finished beef; air-chilled organic chicken ONLY; wild-caught seafood; OrgaNICK Corn & Soy Feed Free eggs (Sprouts in-store); Maple Hill grass-fed Greek yogurt (Publix). Bone broth rice; gelatin in beef. Low oil. Named low-cal sides. No cabbage. Macros are estimates.",
  "costEstimates": {
   "currency": "USD",
-  "pricedOn": "2026-12-24",
+  "pricedOn": "2026-12-31",
   "label": "Estimated · excl. tax/delivery",
   "sections": {
-   "Meat & seafood": 198.09,
-   "Eggs & dairy": 133.75,
-   "Organic vegetables": 62.99,
-   "Organic fruit": 51.89,
-   "Pantry & house staples": 37.44
+   "Meat & seafood": 194.84,
+   "Eggs & dairy": 152.01,
+   "Organic vegetables": 75.33,
+   "Organic fruit": 60.76,
+   "Pantry & house staples": 49.42
   },
-  "coreTotal": 484.16,
-  "withPantryLow": 484.16,
-  "note": "Whole Foods (Amazon) $69.92 + Sprouts $325.32 + Publix (Instacart) $88.92. Unit prices carried from prior Sprouts/WF/Publix checks; items marked est are estimates. Unpriced: Noble isolate + Equip protein (check-off)."
+  "coreTotal": 532.36,
+  "withPantryLow": 532.36,
+  "note": "Whole Foods (Amazon) $71.92 + Sprouts $361.25 + Publix (Instacart) $99.19. Chuck, frozen sockeye and Maple Hill prices rechecked Dec 31, 2026; all other prices carried over or estimated. Unpriced: protein powders (check stock)."
  },
  "dinners": [
   {
    "day": "Mon",
-   "date": "Dec 28",
-   "name": "Travel day: drive home from Sevierville, TN",
-   "desc": "Check-out from Everwell in Sevierville and drive home to South Florida (~11–12 hr). No home meal prep tonight — grab an easy road dinner or takeout on arrival. Schedule Sprouts, Whole Foods and Publix deliveries for Monday evening (if home in time) or Tuesday morning 8–10 AM ahead of the 10:30 AM batch cook.",
-   "nightOut": true,
-   "plate": []
-  },
-  {
-   "day": "Tue",
-   "date": "Dec 29 (cook day)",
-   "name": "Car dinner after dance (Rory + Chloe): apple-ginger beef rice jars · Wendy's bowl at home",
-   "desc": "Cook-day anchor: Rory's Mild Apple-Ginger Braised Chuck Roast (no sear, miso + tomato paste, gelatin bloomed in 2 cups bone broth, 325°F covered ~4 hrs) goes in the oven at 11:00 AM during Tuesday's batch cook and shreds at 3:00 PM. Packed steaming into preheated steel thermal jars over bone broth rice for Rory + Chloe in the car after dance, with cucumber & red bell pepper spears. Wendy eats the same bowl at home topped with a fried OrgaNICK egg and green onion. (If dance is on holiday break, serve as easy bowls at home!) Also yields Chloe's Wednesday lunch.",
-   "side": "Cucumber + red bell pepper spears (+ apple slices for Chloe)",
+   "date": "Jan 4",
+   "name": "Mild citrus-garlic shredded chuck + bone broth rice",
+   "desc": "Sunday's braised chuck roast with orange, lime, garlic and cumin over bone broth rice. Mild for everyone; hot sauce on the side for Rory.",
+   "side": "Honey-cumin roasted carrots (carrots, cumin, smoked paprika, honey, bone broth)",
    "anchor": true,
-   "firstCook": true,
    "plate": [
     {
-     "id": "agchuck",
-     "g": 160
+     "id": "j4_citrus",
+     "g": 155
     },
     {
      "id": "bbrice",
-     "g": 150
+     "g": 160
     },
     {
-     "id": "spears",
+     "id": "j4_carrots",
      "g": 150
     }
    ],
    "recipe": {
-    "serves": "3 tonight (cooked beef: Rory 160 g · Wendy 160 · Chloe 70) + 70 g for Chloe's Wed lunch (~160 g spare for Fri/Sat)",
-    "time": "15 min prep · ~4 hr covered at 325°F (in by 11:00 AM, shred 3:00 PM) · 15 min jar pack before dance",
+    "serves": "3 lb raw → about 880 g cooked shredded beef: Mon dinner 400 g · Tue car dinner 240 g · Chloe Tue lunch 70 g · ~170 g spare",
+    "time": "30 min prep · 4 hr covered at 325°F · Sun Jan 3, 10:00 AM – 3:00 PM",
     "ingredients": [
-     "3.5 lb (1.59 kg) grass-fed, grass-finished chuck roast, cut into 3 big chunks (fridge, from Tue morning delivery)",
-     "1 organic apple, grated (~180 g)",
-     "1 medium organic yellow onion, diced (~150 g)",
-     "4 garlic cloves, minced",
-     "10 g fresh ginger, grated (1-in piece)",
-     "42 g (2 Tbsp) raw honey",
-     "30 g (2 Tbsp) organic apple cider vinegar",
-     "120 g (½ cup) organic low-sodium tamari",
-     "480 g (2 cups) organic beef bone broth — the ONLY other liquid (never add more). Bloom 10 g (1½ Tbsp) grass-fed gelatin in 60 g of this measured broth.",
-     "14 g (1 Tbsp) toasted sesame oil",
-     "16 g (1 Tbsp) organic tomato paste + 6 g (1 tsp) white miso whisked into a splash of the measured broth",
-     "1½ tsp kosher salt, ¾ tsp black pepper. No added oil, no sear.",
-     "Bone broth rice (today's batch, warm): Rory 150 g · Wendy 140 g · Chloe 100 g (+ 2 Tbsp broth to rewarm)",
-     "Spears: 1 organic English cucumber + 1 organic red bell pepper in sticks (~300 g: Rory 150 g · Wendy 90 g · Chloe 60 g); 1 small organic apple sliced for Chloe",
-     "Wendy (at home): 1 OrgaNICK egg fried with avocado spray + 1 sliced green onion",
-     "Rory only: chili crisp or hot sauce on the side",
-     "Gear: Chloe's 12 oz LunchBots steel thermal jar + a second wide-mouth steel thermal jar for Rory, insulated bag, steel bento + ice pack for spears, stainless forks"
+     "1,361 g (3 lb) grass-fed, grass-finished chuck roast, cut into 3 chunks",
+     "150 g organic yellow onion, sliced",
+     "20 g organic garlic, smashed",
+     "100 g fresh organic orange juice",
+     "50 g fresh organic lime juice + 2 g lime zest",
+     "30 g organic low-sodium tamari",
+     "21 g raw honey",
+     "20 g organic tomato paste",
+     "6 g organic white miso",
+     "400 g organic beef bone broth (includes 60 g for blooming gelatin)",
+     "10 g grass-fed unflavored gelatin",
+     "5 g ground cumin",
+     "3 g dried oregano",
+     "2 g smoked paprika",
+     "8 g kosher salt",
+     "2 g black pepper",
+     "Monday dinner rice: 420 g bone broth rice — Rory 160 g, Wendy 170 g, Chloe 90 g",
+     "Monday side: 340 g honey-cumin roasted carrots — Rory 150 g, Wendy 130 g, Chloe 60 g",
+     "Heat on the side for Rory only: 5 g hot sauce or chili crisp"
     ],
     "steps": [
-     "10:30 AM: oven to 325°F, rack in the lower third for the covered 5–6 qt ceramic pot or Dutch oven.",
-     "Pat the chuck dry; season all sides with the salt and pepper. No sear: straight into the pot.",
-     "Add the grated apple, onion, garlic, ginger, honey, vinegar, tamari, bone broth with bloomed gelatin, sesame oil, tomato paste and miso. Turn beef to coat.",
-     "By 11:00 AM: lid on tight; braise ~4 hours undisturbed while you run Tuesday's batch cook.",
-     "3:00 PM: check tenderness — done when it shreds easily with two forks (~200–205°F internal). If it resists, give it 20–30 min more.",
-     "Shred in the pot and toss through the juices. If thin, simmer uncovered on the stove 5–8 min until glossy and clinging to the beef (Rory prefers less soupy).",
-     "Pack Chloe's Wed container right away: 70 g beef + 1 Tbsp juices + 100 g bone broth rice (FRIDGE; Wed is inside the Tue–Thu window). Store any spare beef in glass (FRIDGE for Wed/Thu or FREEZER for next week).",
-     "Before leaving for dance: preheat both steel thermal jars with boiling water 5–10 min, then dump. Reheat beef + juices to 165°F in a covered stainless skillet; warm rice covered with 2 Tbsp broth in glass (2–3 min) to steaming.",
-     "Pack jars: rice first, beef + juices on top, lids tight (holds >140°F for 4–5 hrs; eat within 4 hrs). Pack cucumber/pepper spears + apple in steel bento with ice pack.",
-     "Wendy (at home): reheat 160 g beef + 140 g rice to 165°F, fry 1 OrgaNICK egg 2–3 min (lid on 30 s to set white), top with green onion; spears on the side.",
-     "Rory: 160 g beef, 150 g rice, 150 g spears ≈ 566 cal / 51 g P."
+     "10:00 AM Sunday Jan 3: preheat oven to 325°F, rack in lower third. Sprinkle 10 g gelatin over 60 g cold beef broth in a glass cup; rest 5 min.",
+     "Spread onion and garlic in the bottom of a 5–6 qt ceramic pot or Dutch oven. Season beef with salt and pepper and place on top; no searing and no oil.",
+     "Whisk orange juice, lime juice and zest, tamari, honey, tomato paste, miso, cumin, oregano, paprika, remaining 340 g broth and bloomed gelatin. Pour around the beef.",
+     "10:30 AM: cover tightly and braise at 325°F for 4 hours.",
+     "2:30 PM: beef should shred with two forks and read about 200–205°F. If it resists, keep covered for another 15–20 min and shift the later oven round by the same amount.",
+     "Shred beef in the pot. Reduce juices uncovered over medium heat 8–10 min, until glossy and coating a spoon; toss most of the juice through the beef.",
+     "Cool in a shallow layer on a clean half-sheet pan for no more than 20 min while packing. G6 FRIDGE: 640 g beef (Monday 400 g + Tuesday car dinner 240 g) + 70 g juices = 710 g. Add Chloe's Tuesday lunch beef, 70 g + 10 g juices, to the free side of G2. G9 FREEZER: ~170 g spare beef + 20 g juices, for Saturday lunch.",
+     "Monday 5:15 PM: reheat G1 rice and carrots and Monday's beef from G6 to 165°F. Return Tuesday's beef to the fridge immediately.",
+     "Reheat: microwave covered in glass 2–3 min with 15 g broth or water, stirring halfway, or heat covered in a stainless skillet over medium 4–5 min; stir and continue until the center reaches 165°F. Never microwave steel containers.",
+     "Tonight: move 700 g wild sockeye from freezer to FRIDGE for Wednesday."
     ],
-    "scale": "Rory 160 g beef / 150 g rice / 150 g spears · Wendy 160 g beef / 140 g rice / 1 fried egg / 90 g spears · Chloe 70 g beef / 100 g rice / 60 g spears + apple"
+    "scale": "Beef: Rory 155 g · Wendy 175 g · Chloe 70 g. Rice: Rory 160 g · Wendy 170 g · Chloe 90 g. Carrots: Rory 150 g · Wendy 130 g · Chloe 60 g.",
+    "leftovers": "Tuesday car dinner and Chloe's Tuesday lunch come from this roast. Spare beef is frozen Sunday for Saturday lunch.",
+    "rory": "Rory's plate ≈ 617 cal / 51 g protein / 64 g carbs / 17 g fat (estimate)."
    },
    "sideRecipes": [
     {
-     "title": "Batch bone broth jasmine rice (stainless pot, cooled on sheet pan)",
-     "serves": "Total ~2,650 g cooked: 9 'fire' lunch boxes (1,200 g) + Tue jars (390 g) + Chloe Wed (100 g) + Wed salmon (350 g) + Sun bulgogi (350 g) + ~260 g buffer",
-     "time": "25 min active/simmer + 20 min sheet-pan cool (Tue 11:05 AM)",
+     "title": "Sunday batch: bone broth jasmine rice",
+     "serves": "2 simultaneous batches; ~3,840 g cooked; 3,650 g assigned + ~190 g buffer",
+     "time": "Sun Jan 3, 10:35 AM – 12:05 PM",
      "ingredients": [
-      "1,000 g (~5 cups) organic white jasmine rice, rinsed until water runs mostly clear",
-      "1,440 g (6 cups / 1.5 cartons) organic chicken bone broth",
-      "1½ tsp kosher salt"
+      "1,450 g organic white jasmine rice, divided into 2 × 725 g",
+      "2,088 g organic chicken bone broth, divided into 2 × 1,044 g",
+      "8 g kosher salt, divided into 2 × 4 g"
      ],
      "steps": [
-      "Bring rinsed rice, bone broth and salt to a boil in a large heavy stainless pot over high heat (no rice cooker).",
-      "Drop heat to lowest setting, cover tight, and simmer 15 min undisturbed. Turn off heat and rest covered 10 min.",
-      "Fluff with a fork and spread thin across two rimmed half-sheet pans to cool fast (into fridge/freezer within 1 hour).",
-      "Portion: 120 g into each of Rory's 5 lunch boxes; 150 g into each of Wendy's 4 lunch boxes; 390 g glass container for Tue night (FRIDGE); 100 g into Chloe's Wed container (FRIDGE); 350 g glass container for Wed salmon (FRIDGE); 350 g glass container for Sun bulgogi (FREEZER)."
+      "10:35 AM: rinse each 725 g rice portion in a stainless strainer until the water runs mostly clear. Put each portion, with 1,044 g broth and 4 g salt, into its own heavy 6-qt stainless pot (no rice cooker). Bring both to a boil over high heat, about 10 min.",
+      "Cover, reduce to the lowest heat and simmer 15 min undisturbed. Turn off heat and rest covered 10 min. Rice is done when tender and the liquid is absorbed; if still firm, add 30 g water and steam covered 3–5 min more.",
+      "11:10 AM: fluff and spread rice thinly over two clean rimmed 18 × 13 in half-sheet pans. 11:45 AM: weigh and pack while the rice finishes releasing steam; refrigerate or freeze by 12:10 PM.",
+      "Adult lunches, chicken + rice — S1 FRIDGE Mon, S2 FRIDGE Tue, S3 FRIDGE Wed, S4 FREEZER Thu: each gets Rory 150 g rice + 170 g chicken and Wendy 150 g rice + 180 g chicken = 650 g per container. S5 FREEZER Fri: Rory 150 g rice + 170 g chicken = 320 g.",
+      "G1 FRIDGE Mon dinner: 420 g rice (Rory 160 g, Wendy 170 g, Chloe 90 g) + 340 g carrots.",
+      "G2 FRIDGE Tue: 500 g rice (Rory 160 g, Wendy 150 g, Chloe dinner 90 g, Chloe lunch 100 g) + Wendy's 170 g meatballs + Chloe's lunch 70 g beef and 10 g juices = 750 g.",
+      "G3 FRIDGE Wed dinner + Chloe Wed lunch: 490 g rice (Rory 140 g, Wendy 160 g, Chloe dinner 90 g, Chloe lunch 100 g) + ~190 g buffer, to use by Wednesday.",
+      "G4 FREEZER Thu dinner + Wendy Fri lunch: 530 g rice (Thu: Rory 130 g, Wendy 160 g, Chloe 90 g; Fri lunch: Wendy 150 g).",
+      "G5 FREEZER Sun Jan 10 dinner: 380 g rice (Rory 130 g, Wendy 160 g, Chloe 90 g).",
+      "Label every container with contents, day, grams and 'cooked 1/3'. Reheat: microwave covered in glass 2–3 min with 15 g broth or water, stirring halfway, or heat covered in a stainless skillet over medium 4–5 min; stir and continue until the center reaches 165°F. Never microwave steel containers."
      ]
     },
     {
-     "title": "Lemon-oregano air-fried chicken breast (9 'fire' lunch boxes)",
-     "serves": "5 lb (2.27 kg) raw → ~1,720 g cooked: Rory 5 × 200 g (1,000 g) + Wendy 4 × 180 g (720 g)",
-     "time": "10 min prep · ~40 min across 4 air-fryer batches (Tue 11:25 AM – 12:15 PM)",
+     "title": "Honey-cumin roasted carrots (Monday side)",
+     "serves": "3: ~400 g cooked; Rory 150 g · Wendy 130 g · Chloe 60 g · ~60 g spare for Chloe breakfasts/lunches",
+     "time": "10 min prep · 25–30 min at 425°F",
      "ingredients": [
-      "5 lb (2.27 kg) organic AIR-CHILLED boneless skinless chicken breasts (Whole Foods — confirm listing says air-chilled), cut into even 1¼-in chunks",
-      "45 g (3 Tbsp) fresh lemon juice + zest of 1 organic lemon",
-      "2 Tbsp dried oregano, 2 tsp garlic powder, 1 tsp onion powder, 1 tsp smoked paprika",
-      "2½ tsp kosher salt, 1 tsp black pepper, avocado oil spray"
+      "550 g organic carrots, cut into ½-in sticks",
+      "7 g raw honey",
+      "60 g organic chicken bone broth",
+      "2 g ground cumin",
+      "1 g smoked paprika",
+      "2 g kosher salt",
+      "1 g avocado oil spray"
      ],
      "steps": [
-      "Toss chicken chunks with lemon juice, zest, oregano, garlic powder, onion powder, paprika, salt and pepper.",
-      "Air-fry at 400°F in 4 single-layer batches (mist basket lightly with spray), 9–11 min per batch, shaking halfway, until 165°F internal.",
-      "Spread cooked batches on a clean sheet pan to cool before boxing so condensation doesn't steam the crust."
+      "2:00 PM Sunday: cut carrots. At 3:15 PM, toss with all ingredients and spread on parchment-lined 18 × 13 in half-sheet tray 1.",
+      "Roast at 425°F for 25–30 min, turning at 15 min, until the edges are caramelized and a fork slides in easily.",
+      "Cool and pack 340 g into G1 FRIDGE beside Monday's rice. Put the ~60 g spare in a small glass jar in the FRIDGE for Monday or Tuesday breakfasts (Chloe). Reheat: microwave covered in glass 2–3 min with 15 g broth or water, stirring halfway, or heat covered in a stainless skillet over medium 4–5 min; stir and continue until the center reaches 165°F. Never microwave steel containers."
      ]
     },
     {
-     "title": "Assemble 9 'fire' lunch boxes + Maple Hill aji verde",
-     "serves": "Rory Tue–Sat (5 boxes) · Wendy Tue–Fri (4 boxes). Fridge = Tue–Thu; Freezer = Fri–Sat.",
-     "time": "20 min (Tue 1:45 PM)",
+     "title": "Cumin-lime chicken breast for adult lunches",
+     "serves": "5 lb (2,268 g) raw → ~1,570 g cooked: Rory 5 × 170 g (850 g) + Wendy 4 × 180 g (720 g)",
+     "time": "Sun Jan 3, 10:45 AM – 12:50 PM",
      "ingredients": [
-      "1,720 g cooked lemon-oregano chicken breast (Rory 200 g × 5 · Wendy 180 g × 4)",
-      "1,200 g cooled bone broth rice (Rory 120 g × 5 · Wendy 150 g × 4)",
-      "900 g organic frozen peas and carrots (3 × 16 oz bags → 100 g per box, straight from frozen — only veg, no roasted veg)",
-      "Aji verde Batch 1 (for Tue–Thu lunches, ~280 g): 170 g Maple Hill whole-milk Greek yogurt, 30 g fresh cilantro, 15 g Organic Valley grated parmesan, 15 g fresh lime juice, 1 garlic clove, 3 g (½ tsp) kosher salt, 1–2 Tbsp water to blend smooth (no jalapeño; Rory adds heat on the side). Blend Batch 2 (1.5×) Thu night for Fri Peruvian thighs + Fri/Sat lunches."
+      "2,268 g (5 lb) organic AIR-CHILLED boneless skinless chicken breasts, cut into even 1¼-in chunks",
+      "45 g fresh organic lime juice + 3 g lime zest",
+      "5 g ground cumin",
+      "4 g smoked paprika",
+      "4 g garlic powder",
+      "3 g onion powder",
+      "3 g dried oregano",
+      "10 g kosher salt",
+      "2 g black pepper",
+      "3 g avocado oil spray"
      ],
      "steps": [
-      "Blend Batch 1 aji verde in a blender until bright green and smooth; portion into small glass condiment jars (~40 g for Rory, ~45 g for Wendy; keep cold, never freeze).",
-      "Pack 9 glass/stainless containers: rice, chicken, 100 g peas & carrots per box. Label each with name, day, grams and 'cooked 12/29'.",
-      "FRIDGE: Rory Tue–Thu (3 boxes) + Wendy Tue–Thu (3 boxes). FREEZER: Rory Fri–Sat (2 boxes) + Wendy Fri (1 box).",
-      "Reheat: microwave covered in glass 2½–3 min (or stainless skillet with 1 Tbsp water) to 165°F; top with cold aji verde after reheating. Rory box ≈ 580 cal / 72 g P / 47 g C / 10 g F."
+      "10:45 AM Sunday: toss chicken with lime juice, zest and all seasonings in a glass bowl. Keep refrigerated between batches.",
+      "11:10 AM–12:05 PM: air-fry in 4 batches of about 567 g at 400°F, 10–12 min per batch, shaking halfway. Done when 165°F in the thickest piece and juices run clear.",
+      "Transfer cooked batches to a clean stainless bowl to cool.",
+      "12:30 PM: add chicken to S1–S5, which already hold the rice (see rice recipe). S1 Mon, S2 Tue, S3 Wed → FRIDGE by 12:50 PM. S4 Thu and S5 Fri → FREEZER on Sunday.",
+      "If cooked chicken exceeds 1,570 g, add up to 60 g extra to S1 for Monday; freeze any remainder with S5."
+     ]
+    },
+    {
+     "title": "Adult lunches: peas and carrots + honey-Dijon Maple Hill sauce",
+     "serves": "Rory Mon–Fri (5) · Wendy Mon–Thu (4) · Wendy Fri shawarma lunch",
+     "time": "5 min assembly per lunch",
+     "ingredients": [
+      "1,570 g cooked cumin-lime chicken breast: Rory 170 g per lunch; Wendy 180 g",
+      "1,350 g bone broth rice: 150 g per lunch × 9",
+      "1,000 g organic frozen peas and carrots: 100 g × 9 chicken lunches + 100 g for Wendy's Friday shawarma lunch (peas and carrots are the only vegetable in Rory's chicken lunches)",
+      "Sauce Batch 1, Mon–Wed: 180 g Maple Hill whole-milk Greek yogurt, 12 g organic Dijon mustard, 8 g raw honey, 5 g lemon juice",
+      "Sauce Batch 2, make Wednesday Jan 6 night for Thu–Fri: 90 g Maple Hill whole-milk Greek yogurt, 6 g organic Dijon mustard, 4 g raw honey, 3 g lemon juice",
+      "Wendy Friday lunch: 180 g shawarma chicken from G10 + 150 g rice from G4 + 100 g peas and carrots"
+     ],
+     "steps": [
+      "Sunday 12:50 PM: whisk Sauce Batch 1 in a glass jar and keep in FRIDGE. Make Batch 2 Wednesday night the same way. Do not freeze yogurt sauce.",
+      "Keep peas and carrots frozen. For each lunch, steam 100 g peas and carrots in a glass bowl with 10 g water, covered, for 2 min, or simmer in a stainless saucepan 3–4 min.",
+      "Transfer the day's portion from steel to glass: Rory 170 g chicken + 150 g rice; Wendy 180 g chicken + 150 g rice. Reheat covered with 15 g broth for 2–3 min to 165°F, or in a stainless skillet 4–5 min. For a packed lunch, return hot food to the clean steel container or carry cold and reheat later.",
+      "Add cold sauce after heating: Rory 30 g, Wendy 35 g.",
+      "Rory chicken lunch ≈ 578 cal / 66 g protein / 56 g carbs / 8 g fat. Wendy chicken lunch ≈ 600 cal / 70 g protein / 56 g carbs / 9 g fat.",
+      "Wendy Friday: reheat 180 g shawarma and 150 g rice to 165°F with 100 g peas and carrots.",
+      "Storage: Mon–Wed lunches FRIDGE; Thursday and Friday lunches FREEZER from Sunday. Thaw Thursday lunches Wednesday night and Friday lunches Thursday night (Wendy's Friday rice is packed with Thursday dinner rice; move it to the fridge Wednesday night)."
+     ]
+    },
+    {
+     "title": "Chloe Monday lunch: Bell & Evans nuggets + oven sweet potato wedges",
+     "serves": "1 Chloe lunch (shown here for Chloe; dinner recipes are for 3)",
+     "time": "Sweet potatoes 25 min Sunday · nuggets 12–14 min Monday morning",
+     "ingredients": [
+      "100 g Bell & Evans organic breaded chicken nuggets (about 5–6 pieces)",
+      "180 g organic sweet potato, cut into thin wedges → about 130 g cooked",
+      "1 g avocado oil spray",
+      "1 g kosher salt",
+      "20 g Maple Hill whole-milk Greek yogurt + 4 g raw honey",
+      "40 g organic cucumber coins",
+      "100 g organic pear slices"
+     ],
+     "steps": [
+      "3:15 PM Sunday Jan 3: toss sweet potato wedges with spray and salt; roast on parchment-lined half-sheet tray 2 at 425°F for 25 min, turning halfway, until tender and browned. Cool and store 130 g in a small glass jar, FRIDGE.",
+      "Monday Jan 4 morning: bake raw Bell & Evans nuggets at 400°F for 12–14 min, turning halfway, until golden and 170°F inside. Reheat sweet potatoes in the oven or an 8-in stainless skillet for 4–5 min to 165°F.",
+      "Fill Chloe's 12 oz LunchBots jar with boiling water 5–10 min, empty, then pack hot nuggets and sweet potatoes (230 g).",
+      "Pack honey-yogurt dip in a small steel dip cup; pack cucumber and pear in the steel bento with an ice pack. Serve within 4 hours."
+     ]
+    },
+    {
+     "title": "Chloe Tuesday lunch: citrus-garlic beef + bone broth rice",
+     "serves": "1 Chloe lunch",
+     "time": "10 min Tuesday morning",
+     "ingredients": [
+      "70 g cooked citrus-garlic shredded beef + 10 g juices (from G2)",
+      "100 g bone broth rice (from G2)",
+      "40 g organic cucumber coins",
+      "100 g organic strawberries, hulled and quartered"
+     ],
+     "steps": [
+      "Sunday Jan 3: store the beef and rice in G2 FRIDGE.",
+      "Tuesday Jan 5 morning: reheat beef and rice covered in a glass bowl with 10 g water for 90 sec–2 min, to 165°F.",
+      "Preheat the 12 oz LunchBots jar with boiling water 5–10 min, empty, and pack the hot 180 g portion.",
+      "Pack cucumber and strawberries in the steel bento with an ice pack. Serve within 4 hours."
+     ]
+    },
+    {
+     "title": "Chloe Wednesday lunch: egg fried rice with peas and carrots",
+     "serves": "1 Chloe lunch",
+     "time": "10 min Wednesday morning",
+     "ingredients": [
+      "100 g OrgaNICK eggs (2 large), beaten",
+      "100 g cold bone broth rice (from G3)",
+      "50 g organic frozen peas and carrots",
+      "3 g organic low-sodium tamari",
+      "15 g organic chicken bone broth",
+      "1 g avocado oil spray",
+      "100 g organic mandarin segments (about 2 small mandarins)"
+     ],
+     "steps": [
+      "Store rice in G3 FRIDGE from Sunday Jan 3.",
+      "Wednesday Jan 6 morning: heat an 8-in stainless skillet over medium with avocado spray. Add eggs and scramble 1–2 min until just set; remove to a glass plate.",
+      "Add broth and peas and carrots to the skillet; cook covered 2 min. Add rice and tamari, stirring 2–3 min until hot. Return eggs and cook 1 min more until the mixture reaches 165°F and eggs are fully set.",
+      "Pack about 250 g hot fried rice into the preheated 12 oz LunchBots jar (boiling water 5–10 min, then emptied). Pack mandarin in the steel bento. Serve within 4 hours."
+     ]
+    },
+    {
+     "title": "Chloe Thursday lunch: wild sockeye + butter-parmesan pasta",
+     "serves": "1 Chloe lunch",
+     "time": "12 min Wednesday dinner prep + 10 min Thursday morning",
+     "ingredients": [
+      "70 g cooked miso-honey-ginger wild sockeye, flaked and checked for bones (from Wednesday dinner)",
+      "45 g dry organic fusilli pasta → 100 g cooked",
+      "4 g organic grass-fed butter",
+      "5 g organic grass-fed grated parmesan",
+      "2 g kosher salt for pasta water",
+      "50 g organic frozen peas and carrots",
+      "80 g organic blueberries, halved"
+     ],
+     "steps": [
+      "Wednesday Jan 6 evening: cook 45 g pasta in a 2-qt stainless saucepan with 1,000 g water and 2 g salt for 9–11 min until tender Drain, toss with butter and parmesan. Cool and refrigerate 100 g pasta in a small glass container, separate from the 70 g salmon.",
+      "Thursday Jan 7 morning: reheat 100 g pasta, 70 g salmon and 50 g peas and carrots covered in glass with 10 g water for 2–3 min, to 165°F. Check salmon again for bones.",
+      "Pack 220 g into the preheated 12 oz LunchBots jar (boiling water 5–10 min, then emptied). Pack halved blueberries in the steel bento with an ice pack. Serve within 4 hours."
      ]
     }
    ],
-   "cal": 566,
+   "cal": 617,
+   "protein": 51
+  },
+  {
+   "day": "Tue",
+   "date": "Jan 5",
+   "name": "Car dinner after dance (Rory + Chloe): citrus-garlic beef rice jars · Wendy at home: Greek meatball bowl with fried egg",
+   "desc": "Rory and Chloe take steaming steel jars of citrus-garlic beef and bone broth rice for after dance. Wendy has her own Greek meatball bowl at home with a fried OrgaNICK egg, tzatziki and garlic-lemon spinach.",
+   "side": "Rory + Chloe: honey-lemon carrot-cucumber slaw (carrot, cucumber, parsley, lemon, honey) · Wendy: garlic-lemon wilted spinach (spinach, garlic, bone broth, lemon)",
+   "plate": [
+    {
+     "id": "j4_citrus",
+     "g": 155
+    },
+    {
+     "id": "bbrice",
+     "g": 160
+    },
+    {
+     "id": "j4_slaw",
+     "g": 150
+    }
+   ],
+   "recipe": {
+    "serves": "3: Rory + Chloe in the car; Wendy at home",
+    "time": "20 min before leaving for dance · Wendy cooks her meal in 15 min at home",
+    "ingredients": [
+     "240 g cooked citrus-garlic beef + 30 g juices: Rory 155 g · Chloe 85 g",
+     "400 g bone broth rice: Rory 160 g · Chloe 90 g · Wendy 150 g",
+     "Honey-lemon carrot-cucumber slaw: 130 g organic carrot, shredded; 100 g organic cucumber, cut in matchsticks; 5 g parsley, chopped; 7 g lemon juice; 5 g raw honey; 1 g kosher salt (Rory 150 g · Chloe 80 g · ~17 g extra)",
+     "Chloe: 80 g organic apple slices + 3 g lemon juice",
+     "Rory only: 5 g hot sauce in a small steel or glass container",
+     "Wendy at home: 170 g Greek beef meatballs, 150 g bone broth rice (included above), 50 g OrgaNICK egg (1 large), 1 g avocado oil spray",
+     "Wendy's tzatziki: 30 g Maple Hill whole-milk Greek yogurt, 20 g grated cucumber squeezed dry, 1 g dill, 2 g lemon juice",
+     "Wendy's spinach side: 180 g organic baby spinach, 30 g organic chicken bone broth, 3 g garlic, 5 g lemon juice, 1 g kosher salt",
+     "Gear: Chloe's 12 oz LunchBots thermal jar, Rory's wide-mouth steel thermal jar, steel bento, ice pack, stainless forks"
+    ],
+    "steps": [
+     "Sunday: shred carrot and cut cucumber for the slaw; store undressed in a small glass jar in the FRIDGE. Mix Wendy's tzatziki into another small glass jar, FRIDGE. Wendy's meatballs go into G2 FRIDGE on Sunday.",
+     "Tuesday before dance: fill both thermal jars with boiling water for 5–10 min, then empty.",
+     "Warm 240 g beef + 30 g juices and 250 g rice (Rory 160 g + Chloe 90 g) covered in a 10-in stainless skillet over medium heat 5–6 min, until 165°F.",
+     "Pack rice first and beef on top: Rory 315 g + juices; Chloe 175 g + juices. Close tightly and eat within 4 hours.",
+     "Toss slaw ingredients and pack 150 g for Rory and 80 g for Chloe, with apple slices, in the steel bento with an ice pack.",
+     "Wendy at home: reheat 170 g meatballs + 150 g rice covered in glass with 15 g water for 2–3 min to 165°F. Fry the egg in an 8-in stainless skillet over medium heat 3 min, covering for the last minute, until white and yolk are set.",
+     "Wendy's spinach: heat 30 g broth and 3 g garlic in the same skillet over medium heat; add 180 g spinach and toss 2–3 min until fully wilted. Finish with lemon and salt; serve with tzatziki.",
+     "Storage: all Tuesday components are refrigerated on Sunday Jan 3. If any Wendy leftovers remain, refrigerate within 2 hours and eat by Wednesday."
+    ],
+    "scale": "Rory 155 g beef / 160 g rice / 150 g slaw · Chloe 85 g beef / 90 g rice / 80 g slaw + 80 g apple · Wendy 170 g meatballs / 150 g rice / 1 egg / ~40 g tzatziki / spinach",
+    "rory": "Rory's plate ≈ 590 cal / 51 g protein / 58 g carbs / 16 g fat (estimate).",
+    "leftovers": "Wendy's Tuesday meal ≈ 681 cal / 63 g protein / 55 g carbs / 23 g fat (estimate)."
+   },
+   "cal": 590,
    "protein": 51
   },
   {
    "day": "Wed",
-   "date": "Dec 30",
-   "name": "Honey-Dijon dill wild sockeye + lemon-garlic snap peas (easy music-class night)",
-   "desc": "Chloe has music class 3:30–4:30 PM, so dinner is a fast 25-minute sheet-pan cook: wild-caught sockeye salmon brushed with honey, Dijon, lemon and fresh dill, served with crisp broth-sautéed garlic sugar snap peas and Tuesday's bone broth rice. Low-mercury wild sockeye for Wendy while nursing Ava. Mild; chili crisp on the side for Rory.",
-   "side": "Lemon-garlic sugar snap peas (snap peas, garlic, bone broth, lemon zest)",
+   "date": "Jan 6",
+   "name": "Miso-honey-ginger wild sockeye + bone broth rice (easy music-class night)",
+   "desc": "Fast 25-minute dinner after Chloe's 3:30–4:30 PM music class. Low-mercury wild sockeye for Wendy; the extra fillet becomes Chloe's Thursday lunch.",
+   "side": "Ginger-tamari broccoli (broccoli, ginger, garlic, tamari, honey, sesame oil, bone broth)",
    "plate": [
     {
-     "id": "salmon_hd",
+     "id": "salmon_mh",
      "g": 190
     },
     {
      "id": "bbrice",
-     "g": 120
+     "g": 140
     },
     {
-     "id": "snappeas",
+     "id": "j4_broc",
      "g": 150
     }
    ],
    "recipe": {
-    "serves": "3 (raw salmon: Rory ~240 g · Wendy ~250 g · Chloe ~120 g · ~70 g spare)",
-    "time": "25 min fresh-cooked (start ~5:00 PM after music class)",
+    "serves": "3 dinners + Chloe Thursday lunch (700 g raw → ~560 g cooked)",
+    "time": "25 min fresh-cooked Wednesday Jan 6, starting 5:00 PM",
     "ingredients": [
-     "1.5 lb (680 g) wild-caught sockeye salmon fillets, cut into 4 portions (frozen on delivery; move to fridge Tue morning)",
-     "Glaze: 24 g (1½ Tbsp) organic Dijon mustard, 21 g (1 Tbsp) raw honey, 15 g (1 Tbsp) fresh lemon juice, 1 garlic clove grated, 1 Tbsp chopped fresh dill, ¼ tsp kosher salt, pinch black pepper",
-     "Snap peas (~340 g cooked: Rory 150 g · Wendy 130 g · Chloe 60 g): 16 oz (454 g) organic sugar snap peas trimmed, 2 garlic cloves minced, 80 g (⅓ cup) organic bone broth, ¼ tsp salt, zest of ½ lemon + 1 tsp juice",
-     "350 g bone broth rice (FRIDGE, Tuesday batch): Rory 120 g · Wendy 140 g · Chloe 90 g, + 2 Tbsp broth",
-     "Rory only: chili crisp or hot sauce on the side"
+     "700 g wild-caught sockeye salmon: Rory 240 g raw, Wendy 250 g, Chloe 120 g, Chloe Thursday lunch 90 g",
+     "Glaze: 12 g organic white miso, 14 g raw honey, 10 g organic low-sodium tamari, 8 g fresh ginger, grated, 5 g organic garlic, grated, 5 g lemon juice",
+     "1 g avocado oil spray",
+     "Ginger-tamari broccoli: 454 g organic broccoli florets, 60 g organic chicken bone broth, 8 g fresh ginger, grated, 6 g garlic, minced, 10 g organic low-sodium tamari, 5 g raw honey, 3 g toasted sesame oil",
+     "390 g bone broth rice: Rory 140 g, Wendy 160 g, Chloe 90 g",
+     "Rory only: 5 g chili crisp on the side"
     ],
     "steps": [
-     "5:00 PM: oven to 425°F, rack upper-middle; line a half-sheet pan with parchment and mist lightly with avocado oil spray.",
-     "Whisk the Dijon, honey, lemon juice, grated garlic, dill, salt and pepper.",
-     "Pat salmon dry, place skin-side down on the pan, season lightly with salt, and brush evenly with the glaze.",
-     "5:08: roast 10–12 min until the thickest part hits 145°F and flakes easily. Pull Chloe's smaller piece 2 min early once it reaches 145°F.",
-     "Meanwhile, heat a wide stainless skillet over medium-high, add snap peas, garlic, bone broth and salt. Cover 2 min to steam-crisp, then uncover 1–2 min to evaporate liquid; toss off heat with lemon zest and juice.",
-     "Warm the rice covered in glass with 2 Tbsp broth (2–3 min) to steaming.",
-     "Rory: 190 g salmon, 120 g rice, 150 g snap peas ≈ 572 cal / 59 g P.",
-     "Tonight: move 1.5 lb top sirloin steak (for Thu) and 2 lb air-chilled chicken thighs (for Fri) to the fridge; blend fresh aji verde for Fri–Sat if needed tomorrow night."
+     "5:00 PM Wednesday: preheat oven to 425°F. Line one 18 × 13 in half-sheet pan with parchment and mist with avocado spray.",
+     "Whisk glaze. Place salmon skin-side down on the pan, remove any pin bones, and brush glaze over the top. Roast 10–12 min until the thickest part reaches 145°F and flakes easily; check Chloe's smaller pieces at 8 min.",
+     "Meanwhile heat broccoli with 60 g broth in a covered 12-in stainless skillet over medium-high 4 min. Uncover, add ginger, garlic, tamari, honey and sesame oil; cook 2–3 min more until crisp-tender and bright green. Divide: Rory 150 g, Wendy 130 g, Chloe 60 g.",
+     "Reheat: microwave covered in glass 2–3 min with 15 g broth or water, stirring halfway, or heat covered in a stainless skillet over medium 4–5 min; stir and continue until the center reaches 165°F. Never microwave steel containers.",
+     "Cool Chloe's Thursday salmon within 30 min and store 70 g flaked salmon in a small glass container in the FRIDGE (use a container emptied earlier in the week) for Thursday morning. Check it for bones.",
+     "Tonight: move G4 (Thursday rice + Wendy Friday lunch rice) and G7 (Thursday shawarma) and S4 (Thursday adult lunches) from FREEZER to FRIDGE."
     ],
-    "scale": "Rory 190 g salmon / 120 g rice / 150 g snap peas · Wendy 190 g salmon / 140 g rice / 130 g snap peas · Chloe 95 g salmon / 90 g rice / 60 g snap peas"
+    "scale": "Salmon cooked: Rory 190 g · Wendy 200 g · Chloe 95 g · Chloe Thursday lunch 70 g. Broccoli: Rory 150 g · Wendy 130 g · Chloe 60 g.",
+    "rory": "Rory's plate ≈ 610 cal / 59 g protein / 60 g carbs / 14 g fat (estimate)."
    },
-   "cal": 572,
+   "cal": 610,
    "protein": 59
   },
   {
    "day": "Thu",
-   "date": "Dec 31 (NYE)",
-   "name": "Steak night: seared grass-fed sirloin + chimichurri + oven Yukons + green beans",
-   "desc": "Household rotation keeper dressed up for New Year's Eve: seared grass-fed top sirloin finished with bright low-oil parsley-cilantro chimichurri, crisp oven-roasted Yukon Gold potatoes (425°F, never air fryer) and lemon-garlic green beans. Easy to swap with Friday if you go out for NYE!",
-   "side": "Oven-roasted Yukon Gold potatoes (425°F) + lemon-garlic green beans",
+   "date": "Jan 7",
+   "name": "Mild shawarma chicken thigh bites + garlic-lemon yogurt + bone broth rice",
+   "desc": "Proven shawarma keeper, roasted and frozen on Sunday for Thursday. Only Rory gets heat on the side.",
+   "side": "Sumac tomato-cucumber salad (cherry tomatoes, cucumber, red onion, parsley, sumac, lemon)",
    "plate": [
     {
-     "id": "sirloin",
-     "g": 185
-    },
-    {
-     "id": "chimi",
-     "g": 25
-    },
-    {
-     "id": "potato_ov",
-     "g": 160
-    },
-    {
-     "id": "ggbeans",
-     "g": 150
-    }
-   ],
-   "recipe": {
-    "serves": "3 (raw sirloin 1.5 lb / 680 g → ~510 g cooked: Rory 185 g · Wendy 200 g · Chloe 90 g)",
-    "time": "40 min total (potatoes lead; steak sears while potatoes finish)",
-    "ingredients": [
-     "1.5 lb (680 g) grass-fed, grass-finished top sirloin steak, patted dry (thawed in fridge Wed night)",
-     "1½ tsp kosher salt, ¾ tsp cracked black pepper, avocado oil spray",
-     "Low-oil chimichurri (~110 g): 30 g fresh flat-leaf parsley + 15 g cilantro finely chopped, 2 garlic cloves minced, 24 g (1½ Tbsp) extra-virgin olive oil, 30 g (2 Tbsp) red wine vinegar, 2 Tbsp water, ½ tsp dried oregano, ½ tsp kosher salt (optional pinch red pepper flakes on Rory's portion only)",
-     "Oven Yukons (~460 g cooked: Rory 160 g · Wendy 180 g · Chloe 120 g): 650 g organic Yukon Gold potatoes in ¾-in cubes, avocado oil spray, 1 tsp kosher salt, ½ tsp garlic powder",
-     "Lemon-garlic green beans (~320 g cooked: Rory 150 g · Wendy 120 g · Chloe 50 g): 16 oz (454 g) organic green beans trimmed, 2 garlic cloves minced, 60 g (¼ cup) bone broth, ¼ tsp salt, zest of ½ lemon + 1 tsp juice"
-    ],
-    "steps": [
-     "5:00 PM: oven to 425°F, two racks. Pull sirloin out to take the chill off; pat very dry and salt generously.",
-     "Toss cubed Yukons with avocado oil spray, salt and garlic powder. Spread in a single uncrowded layer across a parchment-lined half-sheet pan; roast 28–32 min, flipping at 18 min, until golden and crisp.",
-     "Stir the chimichurri ingredients together in a small glass bowl (set aside at room temp).",
-     "5:20: heat a heavy stainless or cast-iron skillet over medium-high until smoking lightly; mist with spray. Sear sirloin 3–4 min per side until 130–135°F internal for medium-rare (USDA 145°F; cook Chloe's cut piece to 145°F). Rest 8 min on a wooden board, then slice thin against the grain.",
-     "While steak rests, steam-sauté trimmed green beans in a covered stainless skillet with bone broth, garlic and salt 3–4 min until bright green and tender-crisp; uncover 1 min to evaporate liquid, finish with lemon zest and juice.",
-     "Plate with chimichurri spooned over the steak (red pepper flakes on Rory's side only).",
-     "Rory: 185 g sirloin, 25 g chimichurri, 160 g oven Yukons, 150 g green beans ≈ 602 cal / 63 g P.",
-     "Tonight: move Rory + Wendy Fri lunch boxes (and Rory's Sat box tomorrow) from freezer → fridge; blend fresh aji verde (2nd batch) for Fri Peruvian chicken + Fri/Sat lunches; put 2 lb chicken thighs into the Peruvian marinade."
-    ],
-    "scale": "Rory 185 g steak / 25 g chimi / 160 g Yukons / 150 g green beans · Wendy 200 g steak / 30 g chimi / 180 g Yukons / 120 g green beans · Chloe 90 g steak / 120 g Yukons / 50 g green beans"
-   },
-   "cal": 592,
-   "protein": 63
-  },
-  {
-   "day": "Fri",
-   "date": "Jan 1 (New Year's Day)",
-   "name": "Peruvian garlic-cumin chicken thighs + aji verde + oven Yukons + lemon-garlic broccoli",
-   "desc": "Rotation keeper #1: organic AIR-CHILLED chicken thighs marinated in garlic, cumin, smoked paprika, lime and tamari, roasted all on ONE pan so the pooled juices reduce to a glossy glaze, with oven-roasted Yukon potatoes split across TWO pans for maximum crispness, lemon-garlic roasted broccoli and fresh Maple Hill aji verde. Mild; jalapeño or chili crisp on the side for Rory.",
-   "side": "Oven-roasted Yukon Gold potatoes (2 pans) + lemon-garlic roasted broccoli",
-   "plate": [
-    {
-     "id": "pchick",
+     "id": "j4_shawarma",
      "g": 190
     },
     {
-     "id": "ajiverde_mh",
+     "id": "bbrice",
+     "g": 130
+    },
+    {
+     "id": "toum_mh",
      "g": 40
     },
     {
-     "id": "potato_ov",
-     "g": 140
-    },
-    {
-     "id": "lgbroc",
+     "id": "sumacsalad",
      "g": 150
     }
    ],
    "recipe": {
-    "serves": "3 (raw thighs 2 lb / 907 g → ~600 g cooked: Rory 190 g · Wendy 200 g · Chloe 90 g · ~120 g spare)",
-    "time": "10 min marinade Thu night · 35 min roast Fri",
+    "serves": "2.25 lb raw → about 700 g cooked: Thursday 470 g + Wendy Friday lunch 180 g + ~50 g spare",
+    "time": "15 min prep Sunday 10:45 AM · roasts Sun 2:45–3:15 PM · Thursday reheat 15 min",
     "ingredients": [
-     "2 lb (907 g) organic AIR-CHILLED boneless skinless chicken thighs (Whole Foods; thawed in fridge Wed night, marinated Thu night)",
-     "Peruvian marinade: 4 garlic cloves minced, 2 tsp ground cumin, 1½ tsp smoked paprika, 1 tsp dried oregano, 30 g (2 Tbsp) lime juice, 24 g (1½ Tbsp) low-sodium tamari, 14 g (1 Tbsp) olive oil, 1 tsp kosher salt, ½ tsp black pepper",
-     "Oven Yukons (~450 g cooked: Rory 140 g · Wendy 180 g · Chloe 130 g): 650 g organic Yukon Gold potatoes in ¾-in cubes, avocado oil spray, 1 tsp salt, ½ tsp garlic powder — split across TWO sheet pans",
-     "Lemon-garlic broccoli (~340 g cooked: Rory 150 g · Wendy 130 g · Chloe 60 g): 1 lb (454 g) organic broccoli crowns in bite-size florets, 2 garlic cloves minced, avocado oil spray, ½ tsp salt, zest of ½ lemon + 1 tsp juice",
-     "Aji verde (fresh Thu night batch, Maple Hill Greek yogurt, cilantro, parmesan, lime, garlic, salt): Rory 40 g · Wendy 45 g · Chloe 15 g (mild — no jalapeño in main batch; Rory adds sliced jalapeño or chili crisp)"
+     "1,021 g (2.25 lb) organic AIR-CHILLED boneless skinless chicken thighs, cut into 1½-in pieces",
+     "Marinade: 25 g organic tomato paste, 25 g lemon juice, 2 g lemon zest, 12 g garlic, 50 g organic yellow onion, grated, 10 g parsley, 4 g smoked paprika, 4 g ground sumac, 2 g ground cumin, 1 g turmeric, 5 g kosher salt, 1 g black pepper, 5 g extra-virgin olive oil",
+     "Garlic-lemon yogurt sauce (~125 g): 100 g Maple Hill whole-milk Greek yogurt, 2 g garlic, grated, 10 g lemon juice, 1 g smoked paprika, 1 g kosher salt, 10 g water",
+     "Sumac tomato-cucumber salad: 180 g organic cherry tomatoes, quartered; 180 g organic cucumber, diced; 20 g organic red onion, thinly sliced; 8 g parsley; 2 g ground sumac; 10 g lemon juice; 1 g kosher salt",
+     "380 g bone broth rice: Rory 130 g, Wendy 160 g, Chloe 90 g",
+     "Rory only: 1 g red pepper flakes on the side"
     ],
     "steps": [
-     "Thu night (or Fri morning, ≥2 hr): toss thighs in the Peruvian marinade in a glass dish; refrigerate.",
-     "Fri 5:00 PM: oven to 425°F. Arrange ALL thighs on ONE parchment-lined half-sheet pan (snug so pooled juices reduce to a glaze instead of scorching).",
-     "Split the cubed Yukons across your other TWO half-sheet pans, mist with spray, season with salt and garlic powder.",
-     "5:10: roast thighs 22–26 min until deeply browned and 175°F internal (thighs are best at 175°F). Roast Yukons 28–32 min, flipping halfway.",
-     "When thighs hit ~15 min remaining, toss broccoli florets with spray, garlic and salt on a corner or transfer to oven once a pan frees up (or air-fry broccoli at 400°F 8–10 min) until edges char lightly; toss with lemon zest and juice.",
-     "Spoon the reduced pan glaze over the thighs; serve with fresh Maple Hill aji verde on the side.",
-     "Rory: 190 g thighs, 40 g aji verde, 140 g Yukons, 150 g broccoli ≈ 579 cal / 56 g P.",
-     "Tonight: move 2 lb grass-fed 93% ground beef + 350 g frozen Sunday bone broth rice to the fridge (for Sun bulgogi); move Rory's Sat lunch box to the fridge."
+     "10:45 AM Sunday: in a glass bowl, combine marinade ingredients and chicken. Cover with a glass lid and refrigerate.",
+     "2:45 PM Sunday: spread chicken in a single layer on two parchment-lined 18 × 13 in half-sheet pans (trays 1 and 2). Discard leftover marinade.",
+     "Roast at 425°F for 22–28 min, swapping racks at 12 min, until browned at the edges and 175°F in the center. Cool on the pans for 20 min.",
+     "G7 FREEZER: 470 g chicken for Thursday (Rory 190 g, Wendy 190 g, Chloe 90 g). G10 FREEZER: Wendy Friday lunch 180 g chicken + ~50 g spare.",
+     "Thursday 5:10 PM: spread thawed chicken on a parchment-lined half-sheet pan and reheat at 400°F for 8–10 min to 165°F, with edges slightly crisp. Reheat: microwave covered in glass 2–3 min with 15 g broth or water, stirring halfway, or heat covered in a stainless skillet over medium 4–5 min; stir and continue until the center reaches 165°F. Never microwave steel containers.",
+     "Thursday: stir garlic-lemon yogurt ingredients in a glass bowl and refrigerate until serving. Mix the salad and divide: Rory 150 g, Wendy 130 g, Chloe 60 g (cut small); any extra goes to Chloe's next snack.",
+     "Tonight: move G10 (Wendy Friday chicken), S5 (Rory Friday lunch) and Friday's sirloin from FREEZER to FRIDGE."
     ],
-    "scale": "Rory 190 g thighs / 40 g aji verde / 140 g Yukons / 150 g broccoli · Wendy 200 g thighs / 45 g aji verde / 180 g Yukons / 130 g broccoli · Chloe 90 g thighs / 130 g Yukons / 60 g broccoli"
+    "scale": "Thursday: Rory 190 g chicken / 130 g rice / 40 g sauce / 150 g salad · Wendy 190 g / 160 g / 50 g / 130 g · Chloe 90 g / 90 g / 20 g / 60 g",
+    "leftovers": "Wendy Friday lunch: 180 g shawarma chicken + 150 g rice + 100 g peas and carrots. Thaw Thursday night.",
+    "rory": "Rory's plate ≈ 612 cal / 60 g protein / 49 g carbs / 19 g fat (estimate)."
    },
-   "cal": 586,
-   "protein": 57
+   "cal": 612,
+   "protein": 60
+  },
+  {
+   "day": "Fri",
+   "date": "Jan 8",
+   "name": "Steak night: grass-fed sirloin + low-oil chimichurri + cinnamon-paprika sweet potatoes",
+   "desc": "Friday steak-night keeper with roasted sweet potatoes and parmesan asparagus instead of last week's Yukon potatoes and green beans.",
+   "side": "Garlic-lemon parmesan asparagus (asparagus, garlic, lemon, parmesan) + cinnamon-paprika sweet potatoes",
+   "plate": [
+    {
+     "id": "sirloin",
+     "g": 170
+    },
+    {
+     "id": "chimi",
+     "g": 20
+    },
+    {
+     "id": "j4_sweet",
+     "g": 230
+    },
+    {
+     "id": "j4_aspar",
+     "g": 150
+    }
+   ],
+   "recipe": {
+    "serves": "3 (680 g raw steak → ~510 g cooked)",
+    "time": "45 min fresh-cooked Friday Jan 8, starting 4:50 PM",
+    "ingredients": [
+     "680 g (1.5 lb) grass-fed, grass-finished top sirloin steak",
+     "Steak seasoning: 4 g kosher salt, 2 g black pepper, 1 g avocado oil spray",
+     "Sweet potatoes: 700 g organic sweet potatoes, cut into ¾-in cubes, 2 g avocado oil spray, 3 g kosher salt, 1 g ground cinnamon, 1 g smoked paprika",
+     "Asparagus: 454 g (1 lb) organic asparagus, woody ends removed, 1 g avocado oil spray, 2 g kosher salt, 6 g garlic, 10 g lemon juice, 10 g organic grass-fed parmesan",
+     "Chimichurri (~110 g): 30 g flat-leaf parsley, 15 g cilantro, 8 g garlic, 20 g extra-virgin olive oil, 30 g organic red wine vinegar, 20 g water, 1 g dried oregano, 2 g kosher salt",
+     "Rory only: 1 g red pepper flakes on the side"
+    ],
+    "steps": [
+     "Thursday Jan 7 night: move sirloin from FREEZER to FRIDGE.",
+     "4:50 PM Friday: preheat oven to 425°F. Toss sweet potatoes with spray, salt, cinnamon and paprika; spread on a parchment-lined 18 × 13 in half-sheet pan. Roast 30–35 min, turning at 18 min, until tender inside and browned outside.",
+     "Pat steak dry and season both sides. Chop herbs and garlic and stir all chimichurri ingredients in a glass bowl.",
+     "5:15 PM: toss asparagus with spray and salt on a second parchment-lined half-sheet pan. Roast 9–11 min until bright green and tender-crisp. Add minced garlic for the final 2 min; after roasting, finish with lemon juice and parmesan.",
+     "5:18 PM: heat a 12-in cast-iron or stainless skillet over medium-high, mist with spray, and sear steak 3–5 min per side depending on thickness. Cook to 145°F, then rest at least 3 min (8 min resting is better). Slice thinly against the grain.",
+     "Divide sweet potatoes: Rory 230 g, Wendy 200 g, Chloe 120 g. Asparagus: Rory 150 g, Wendy 130 g, Chloe 60 g. Steak: Rory 170 g, Wendy 200 g, Chloe 90 g. Chimichurri: Rory 20 g, Wendy 25 g, Chloe 10 g.",
+     "Storage: cool any leftovers (~50 g steak) within 1 hour into a glass container, FRIDGE, and eat by Saturday Jan 9 lunch. Reheat to 165°F in a covered stainless skillet with 15 g broth for 2–4 min.",
+     "Tonight: move G9 spare beef from FREEZER to FRIDGE for Saturday lunch."
+    ],
+    "scale": "Rory 170 g steak / 20 g chimichurri / 230 g sweet potato / 150 g asparagus · Wendy 200 g / 25 g / 200 g / 130 g · Chloe 90 g / 10 g / 120 g / 60 g",
+    "rory": "Rory's plate ≈ 606 cal / 60 g protein / 55 g carbs / 17 g fat (estimate)."
+   },
+   "cal": 606,
+   "protein": 60
   },
   {
    "day": "Sat",
-   "date": "Jan 2",
+   "date": "Jan 9",
    "name": "Night out (standing — no dinner prep)",
-   "desc": "Standing Saturday night out. Lunch is Rory's Saturday 'fire' chicken box + any leftover Peruvian thighs or apple-ginger beef for Wendy and Chloe.",
+   "desc": "Standing Saturday night out; no dinner prep. Optional Saturday lunch: thawed spare citrus-garlic beef and any Friday leftovers, reheated to 165°F, with organic fruit.",
    "nightOut": true,
    "plate": []
   },
   {
    "day": "Sun",
-   "date": "Jan 3",
-   "name": "Mild bulgogi-style grass-fed beef bowls + fried egg + smashed cucumber salad",
-   "desc": "Fast, cozy 25-minute Sunday skillet dinner before next week's regular Sunday batch cook: grass-fed 93% ground beef simmered in a mild grated-apple, tamari, honey, garlic and ginger glaze thickened with bloomed gelatin, served over bone broth rice with a fried OrgaNICK egg and crisp smashed cucumber salad. Heat on the side for Rory.",
-   "side": "Smashed cucumber salad (English cucumber, rice vinegar, sesame oil, garlic, salt)",
+   "date": "Jan 10",
+   "name": "Greek beef-herb meatballs + Maple Hill tzatziki + bone broth rice",
+   "desc": "Meatballs baked and frozen on Sunday Jan 3, so next Sunday's prep day ends with an easy dinner.",
+   "side": "Garlic-oregano zucchini and red peppers (zucchini, red bell pepper, garlic, oregano, bone broth, lemon)",
    "plate": [
     {
-     "id": "bulgogi",
-     "g": 170
+     "id": "gmeatball",
+     "g": 180
     },
     {
      "id": "bbrice",
-     "g": 120
+     "g": 130
     },
     {
-     "id": "egg_fr",
-     "g": 50
+     "id": "tzatziki_mh",
+     "g": 40
     },
     {
-     "id": "smashcuke",
+     "id": "j4_zup",
      "g": 150
     }
    ],
    "recipe": {
-    "serves": "3 (raw beef 2 lb / 907 g → ~680 g cooked with glaze: Rory 170 g · Wendy 180 g · Chloe 85 g · ~245 g spare for Mon lunch)",
-    "time": "25 min fresh-cooked",
+    "serves": "2 lb raw beef → about 850 g cooked meatballs: Sunday dinner 445 g · Wendy Tuesday 170 g · ~235 g spare",
+    "time": "25 min prep + 16–18 min bake Sunday Jan 3 · 15 min Sunday Jan 10",
     "ingredients": [
-     "2 lb (907 g) organic grass-fed 93% lean ground beef (frozen on delivery; fridge Fri night)",
-     "Bulgogi glaze: ½ organic apple grated (~90 g), 60 g (¼ cup) organic low-sodium tamari, 30 g (1½ Tbsp) raw honey, 3 garlic cloves minced, 8 g fresh ginger grated, 14 g (1 Tbsp) toasted sesame oil, 120 g (½ cup) organic bone broth with 7 g (1 Tbsp) gelatin bloomed in 30 g of it",
-     "3 OrgaNICK pasture-raised eggs (fried with avocado spray: 1 each for Rory & Wendy, optional/scrambled for Chloe)",
-     "350 g bone broth rice (Tuesday batch, thawed from freezer Fri night): Rory 120 g · Wendy 150 g · Chloe 80 g, + 2 Tbsp broth",
-     "Smashed cucumber salad (~340 g: Rory 150 g · Wendy 130 g · Chloe 60 g): 1 large organic English cucumber lightly smashed and chunked, 15 g (1 Tbsp) rice vinegar, 5 g (1 tsp) toasted sesame oil, ½ clove garlic minced, ½ tsp kosher salt, sesame seeds",
-     "2 sliced green onions + sesame seeds to finish; Rory only: chili crisp or sriracha"
+     "907 g (2 lb) organic grass-fed, grass-finished 93% lean ground beef",
+     "100 g OrgaNICK eggs (2 large)",
+     "40 g organic rolled oats",
+     "25 g organic grass-fed grated parmesan",
+     "45 g organic beef bone broth",
+     "8 g grass-fed unflavored gelatin",
+     "60 g organic yellow onion, grated",
+     "15 g fresh parsley, chopped",
+     "12 g organic garlic, grated",
+     "3 g dried oregano",
+     "2 g ground cumin",
+     "4 g kosher salt",
+     "1 g black pepper",
+     "1 g avocado oil spray",
+     "Tzatziki for Sunday Jan 10: 100 g Maple Hill whole-milk Greek yogurt, 60 g organic cucumber grated and squeezed, 4 g fresh dill, 7 g lemon juice, 2 g garlic, 1 g kosher salt",
+     "Side: 400 g organic zucchini half-moons, 150 g organic red bell pepper strips, 45 g organic chicken bone broth, 6 g garlic, 1 g dried oregano, 2 g kosher salt, 10 g lemon juice",
+     "380 g bone broth rice: Rory 130 g, Wendy 160 g, Chloe 90 g",
+     "Rory only: 5 g hot sauce on the side"
     ],
     "steps": [
-     "Toss smashed cucumber chunks with ½ tsp salt in a glass bowl for 5 min, pour off excess water, then toss with rice vinegar, sesame oil, garlic and sesame seeds; chill.",
-     "Bloom 7 g gelatin in 30 g of the bone broth; whisk with remaining broth, grated apple, tamari, honey, garlic, ginger and sesame oil.",
-     "Brown the 93% ground beef in a wide stainless skillet over medium-high heat, breaking into small crumbles, 6–7 min until cooked through (160°F). Pour off excess fat if desired.",
-     "Pour in the bulgogi glaze and simmer uncovered 4–5 min until glossy and thickened around the beef.",
-     "Warm the rice covered in glass with 2 Tbsp broth (2–3 min). Fry OrgaNICK eggs in a lightly sprayed skillet 2–3 min (cover 30 s to set whites).",
-     "Plate bowls: rice, bulgogi beef, fried egg, green onion, sesame seeds, smashed cucumber salad on the side.",
-     "Rory: 170 g bulgogi beef, 120 g rice, 1 fried egg (50 g), 150 g cucumber salad ≈ 644 cal / 61 g P (or skip egg for 572 cal / 55 g P)."
+     "1:20 PM Sunday Jan 3: bloom 8 g gelatin in 45 g cold beef broth for 5 min. Stir in eggs, oats, parmesan, onion, parsley, garlic and seasonings; add beef and mix gently just until combined.",
+     "Roll into ~30 g meatballs (about 40). Place on parchment-lined 18 × 13 in half-sheet tray 3 and mist with spray; refrigerate until the oven is free.",
+     "2:45 PM Sunday Jan 3: bake at 425°F for 16–18 min until browned and 160°F inside. Cool 20 min.",
+     "Pack 170 g meatballs into G2 FRIDGE for Wendy's Tuesday dinner. G8 FREEZER: 445 g for Sunday Jan 10 (Rory 180 g, Wendy 180 g, Chloe 85 g). Add ~235 g spare meatballs to G8 if space allows; G8 is then 680 g. Spare meatballs are for future meals.",
+     "Saturday Jan 9 night: move G8 and G5 from FREEZER to FRIDGE.",
+     "Sunday Jan 10, 5:10 PM: reheat meatballs covered in a glass baking dish at 350°F for 12–15 min with 30 g water, to 165°F. Rice: Reheat: microwave covered in glass 2–3 min with 15 g broth or water, stirring halfway, or heat covered in a stainless skillet over medium 4–5 min; stir and continue until the center reaches 165°F. Never microwave steel containers.",
+     "Side: heat zucchini, red pepper, broth, garlic, oregano and salt in a covered 12-in stainless skillet over medium-high 4 min. Uncover and cook 4–5 min more until tender with lightly browned edges and no standing liquid. Add lemon. Divide: Rory 150 g, Wendy 130 g, Chloe 60 g.",
+     "Mix tzatziki ingredients and serve cold: Rory 40 g, Wendy 40 g, Chloe 20 g."
     ],
-    "scale": "Rory 170 g beef / 120 g rice / 1 egg / 150 g cuke salad · Wendy 180 g beef / 150 g rice / 1 egg / 130 g cuke salad · Chloe 85 g beef / 80 g rice / 60 g cuke"
+    "scale": "Rory 180 g meatballs / 130 g rice / 40 g tzatziki / 150 g vegetables · Wendy 180 g / 160 g / 40 g / 130 g · Chloe 85 g / 90 g / 20 g / 60 g",
+    "rory": "Rory's plate ≈ 615 cal / 57 g protein / 52 g carbs / 20 g fat (estimate)."
    },
-   "cal": 644,
-   "protein": 61
+   "cal": 615,
+   "protein": 57
   }
  ],
  "chloeLunches": [
   {
    "day": "Mon",
-   "date": "Dec 28",
-   "items": "Travel day (drive home from Sevierville, TN) — road lunch + organic apples & snacks",
-   "how": "No home pack needed while driving home. Pack sliced organic apples, berries and easy protein snacks for the car."
+   "date": "Jan 4",
+   "items": "Bell & Evans organic chicken nuggets (100 g) + oven sweet potato wedges (130 g) + honey-yogurt dip + cucumber + organic pear (100 g)",
+   "how": "Sunday: roast sweet potatoes. Monday morning: bake raw nuggets at 400°F 12–14 min to 170°F and reheat sweet potatoes to 165°F. Pack hot in preheated 12 oz LunchBots jar; dip, cucumber and pear in steel bento."
   },
   {
    "day": "Tue",
-   "date": "Dec 29",
-   "items": "Bell & Evans organic breaded chicken nuggets (5–6 pcs) + oven Yukon Gold potato wedges (100 g) + honey mustard + organic apple slices & kiwi",
-   "how": "Bake or air-fry Bell & Evans nuggets (sold raw) at 400°F 12–14 min to 170°F internal alongside potato wedges (180 g raw Yukons, spray, salt, 18–20 min). Pack hot in preheated 12 oz LunchBots thermal jar (or serve warm on a plate if school is on winter break); honey mustard, apple & kiwi in steel bento."
+   "date": "Jan 5",
+   "items": "Citrus-garlic shredded beef (70 g + 10 g juices) + bone broth rice (100 g) + cucumber + organic strawberries (100 g)",
+   "how": "From G2 FRIDGE. Reheat beef and rice to 165°F in glass; pack hot in preheated 12 oz LunchBots jar. Cucumber and quartered strawberries in steel bento."
   },
   {
    "day": "Wed",
-   "date": "Dec 30",
-   "items": "Shredded apple-ginger beef (70 g) + bone broth rice (100 g) + cucumber coins + organic mango & strawberries",
-   "how": "Preheat 12 oz LunchBots thermal jar with boiling water 5–10 min, dump. Reheat Tue's packed beef + rice to 165°F in glass/stainless, load hot into jar. Pack cucumber coins, mango and strawberries in steel bento with ice pack."
+   "date": "Jan 6",
+   "items": "OrgaNICK egg fried rice (2 eggs, 100 g bone broth rice, 50 g peas and carrots) + organic mandarin (100 g)",
+   "how": "Wednesday morning: cook in an 8-in stainless skillet 6–8 min to 165°F. Pack hot in preheated 12 oz LunchBots jar; mandarin in steel bento."
   },
   {
    "day": "Thu",
-   "date": "Dec 31",
-   "items": "Grass-fed beef hot dog (1 link, sliced) + organic pasta (100 g cooked with grass-fed butter & parmesan) + peas & carrots (50 g) + organic apple & blueberries",
-   "how": "Simmer 100 g cooked organic pasta; warm sliced grass-fed beef hot dog and 50 g peas & carrots to 165°F. Toss pasta with ½ tsp grass-fed butter and 1 Tbsp grated parmesan; pack hot in preheated 12 oz LunchBots jar. Apple & blueberries in steel bento."
+   "date": "Jan 7",
+   "items": "Wild sockeye salmon (70 g) + organic fusilli with grass-fed butter and parmesan (100 g) + peas and carrots (50 g) + organic blueberries (80 g)",
+   "how": "Use salmon and pasta cooked Wednesday and refrigerated. Reheat with peas and carrots to 165°F; check salmon for bones. Pack hot in preheated 12 oz LunchBots jar; halved blueberries in steel bento."
   }
  ],
  "breakfasts": [
-  "Rory: Maple Hill organic whole-milk Greek yogurt (~426 g/day split between breakfast and 3 PM snack) with organic berries, raw honey & protein; or 3 OrgaNICK pasture-raised eggs.",
-  "Wendy (nursing Ava): Generous OrgaNICK egg scramble with toast/fruit, or Maple Hill Greek yogurt bowl with mango, berries & honey + afternoon nursing snack.",
-  "Chloe: 2 OrgaNICK scrambled eggs with a carb (toast, rice or leftover potato wedges) + fresh organic fruit (apple, kiwi, mango, berries)."
+  "Rory: Maple Hill organic whole-milk Greek yogurt (~426 g/day split between breakfast and 3 PM snack) with organic berries, raw honey and protein; or 3 OrgaNICK pasture-raised eggs.",
+  "Wendy (nursing Ava): generous OrgaNICK egg scramble with organic toast and fruit, or a Maple Hill Greek yogurt bowl with mango, berries and honey, plus an afternoon snack.",
+  "Chloe: 2 OrgaNICK scrambled eggs with organic toast, rice or leftover sweet potato + fresh organic fruit."
  ],
- "lunches": "Grown-up lunches: 9 'fire' boxes (Rory Tue–Sat = 5; Wendy Tue–Fri = 4). Rory: 200 g lemon-oregano air-fried chicken breast + 120 g bone broth rice + 100 g peas & carrots (only veg) + 40 g Maple Hill aji verde (~580 cal, 72 g P, 47 g C, 10 g F). Wendy: 180 g chicken + 150 g rice + 100 g peas & carrots + 45 g aji verde. Tue–Thu fridge, Fri–Sat freezer.",
+ "lunches": "Adult lunches: Rory Mon–Fri (5), Wendy Mon–Thu (4): cumin-lime air-chilled chicken breast, bone broth rice, 100 g peas and carrots (Rory's only vegetable) and honey-Dijon Maple Hill sauce. Rory: 578 cal / 66 g protein / 56 g carbs / 8 g fat. Wendy Friday: leftover shawarma chicken, rice and peas and carrots. Mon–Wed fridge; Thu–Fri frozen Sunday. Weekly organic fruit haul: 3 lb Honeycrisp or Fuji apples, 4 pears, 6 bananas, 3 lb mandarins, 2 lb strawberries, 12 oz blueberries, 1 lb kiwis and 3 mangoes, plus frozen mango for Creami. Wash fruit just before eating and refrigerate berries.",
  "creami": [
   {
    "name": "2× Honey Vanilla Protein (standing favorite)",
-   "desc": "Per pint: 180 g Maple Hill organic whole-milk Greek yogurt, 110 g organic low-fat cottage cheese, 50 g Organic Valley Grassmilk, 24 g Noble Origins vanilla beef isolate, 25 g raw honey, 1 tsp vanilla extract, pinch sea salt. Blend smooth, freeze flat 24h, spin on Lite Ice Cream + 1 splash Grassmilk re-spin."
+   "desc": "Per pint: 180 g Maple Hill organic whole-milk Greek yogurt, 110 g organic grass-fed cottage cheese, 50 g Organic Valley Grassmilk, 24 g Noble Origins vanilla beef isolate, 25 g raw honey, 4 g vanilla extract, 0.5 g sea salt. Blend smooth, freeze flat 24 h, spin on Lite Ice Cream; re-spin with 15 g Grassmilk if needed."
   },
   {
-   "name": "2× Chocolate Peanut Butter Protein (Rory's 'fire' pint)",
-   "desc": "Per pint: 170 g Maple Hill Greek yogurt, 110 g organic low-fat cottage cheese, 60 g Grassmilk, 1 scoop (~32 g) Equip chocolate peanut butter protein, 10 g organic cocoa powder, 20 g raw honey, pinch sea salt. Blend smooth, freeze 24h, spin Lite Ice Cream + re-spin."
+   "name": "2× Chocolate Peanut Butter Protein",
+   "desc": "Per pint: 170 g Maple Hill organic whole-milk Greek yogurt, 110 g organic grass-fed cottage cheese, 60 g Organic Valley Grassmilk, 32 g Equip chocolate peanut butter protein, 10 g organic cocoa powder, 20 g raw honey, 0.5 g sea salt. Blend smooth, freeze flat 24 h, spin on Lite Ice Cream; re-spin with 15 g Grassmilk if needed."
   },
   {
-   "name": "1× Pure Mango (strictly mango)",
-   "desc": "160 g organic frozen mango (thawed 10 min), 160 g Maple Hill Greek yogurt, 60 g Grassmilk, 20 g raw honey, pinch sea salt (no pineapple or other fruit). Blend smooth, freeze 24h, spin Sorbet/Lite Ice Cream + re-spin."
+   "name": "1× Pure Mango",
+   "desc": "160 g organic frozen mango (thawed 10 min), 160 g Maple Hill whole-milk Greek yogurt, 60 g Organic Valley Grassmilk, 20 g raw honey, 0.5 g sea salt. Blend smooth, freeze flat 24 h, spin on Lite Ice Cream."
   },
   {
-   "name": "1× Raspberry-Honey Swirl (new this week)",
-   "desc": "130 g organic frozen raspberries, 160 g Maple Hill Greek yogurt, 90 g organic low-fat cottage cheese, 50 g Grassmilk, 28 g raw honey, ½ tsp vanilla, pinch sea salt. Blend smooth, freeze 24h, spin Lite Ice Cream + re-spin."
+   "name": "1× Strawberry-Honey",
+   "desc": "140 g organic strawberries (hulled), 160 g Maple Hill whole-milk Greek yogurt, 60 g Organic Valley Grassmilk, 70 g organic grass-fed cottage cheese, 25 g raw honey, 2 g vanilla extract, 0.5 g sea salt. Blend smooth, freeze flat 24 h, spin on Lite Ice Cream."
   },
   {
    "name": "Notes",
-   "desc": "All 6 pints use Maple Hill grass-fed Greek yogurt (> cottage cheese for best texture) and raw honey. Blend Tuesday, freeze flat 24h, spin from Wednesday night."
+   "desc": "All 6 pints use Maple Hill grass-fed Greek yogurt from Publix and are sweetened with raw honey. Blend Sunday Jan 3, freeze flat at least 24 h, spin from Monday Jan 4. Keep frozen; use within 2 weeks."
   }
  ],
  "prep": [
   {
+   "t": "10:00 AM",
+   "title": "Preheat & prep chuck roast",
+   "step": "Preheat oven to 325°F. Store groceries by the thaw schedule. Season the 3 lb chuck and assemble the citrus-garlic braise with bloomed gelatin in the 5–6 qt Dutch oven.",
+   "details": []
+  },
+  {
    "t": "10:30 AM",
-   "title": "Oven on & chuck roast prep",
-   "step": "Preheat oven to 325°F (lower rack). Put away Tue morning delivery: FREEZE sirloin, ground beef, nuggets; FRIDGE chuck, chicken breasts, chicken thighs, salmon (already thawing for Wed). Pat 3.5 lb chuck dry, season, add all apple-ginger braise ingredients + bloomed gelatin into ceramic pot/Dutch oven (no sear).",
+   "title": "Chuck into the oven",
+   "step": "Cover and braise at 325°F for 4 hours.",
    "details": []
   },
   {
-   "t": "11:00 AM",
-   "title": "Chuck roast into oven (4 hr braise)",
-   "step": "Lid on tight, into 325°F oven by 11:00 AM (shreds at 3:00 PM — ready before dance).",
+   "t": "10:35 AM",
+   "title": "Start two pots of bone broth rice",
+   "step": "Rinse 2 × 725 g jasmine rice. Bring to a boil in two 6-qt stainless pots with 1,044 g chicken bone broth and 4 g salt each; simmer covered 15 min, then rest 10 min.",
    "details": []
   },
   {
-   "t": "11:05 AM",
-   "title": "Start batch bone broth rice",
-   "step": "Rinse 1,000 g jasmine rice; bring to boil in stainless pot with 1,440 g chicken bone broth + 1½ tsp salt, simmer covered 15 min, rest 10 min.",
+   "t": "10:45 AM",
+   "title": "Prep all raw chicken",
+   "step": "On a dedicated board, cube and season 5 lb lunch chicken breast, then marinate 2.25 lb shawarma thighs in a glass bowl. Refrigerate both; wash hands, board and utensils.",
    "details": []
   },
   {
-   "t": "11:20 AM",
-   "title": "Season & air-fry 5 lb lunch chicken (4 batches)",
-   "step": "Cube 5 lb WF air-chilled chicken breasts; toss with lemon, oregano, garlic/onion powder, paprika, salt & pepper. Run 4 batches at 400°F (9–11 min each, to 165°F) from 11:25 to 12:15.",
+   "t": "11:10 AM",
+   "title": "Cool rice; start air-frying lunch chicken",
+   "step": "Spread rice thin on two clean half-sheet pans. Air-fry lunch chicken at 400°F in 4 batches, 10–12 min each, to 165°F; finish about 12:05 PM.",
    "details": []
   },
   {
-   "t": "11:35 AM",
-   "title": "Cool rice on two sheet pans",
-   "step": "Spread cooked bone broth rice thin across two half-sheet pans so it cools fast (target fridge/freezer within 1 hour).",
+   "t": "11:45 AM",
+   "title": "Pack rice",
+   "step": "Portion cooled rice into S1–S5 and G1–G5; refrigerate all rice containers by 12:10 PM.",
    "details": []
   },
   {
-   "t": "12:15 PM",
-   "title": "Blend 6 Ninja Creami pints",
-   "step": "Blend 2× Honey Vanilla (Noble isolate), 2× Chocolate PB (Equip), 1× Pure Mango, 1× Raspberry-Honey. Freeze flat 24h (spin from Wednesday night).",
+   "t": "12:05 PM",
+   "title": "Blend 6 Creami pints",
+   "step": "Blend 2 honey vanilla, 2 chocolate peanut butter, 1 mango and 1 strawberry-honey. Freeze flat. Freeze G4 and G5 rice.",
    "details": []
   },
   {
-   "t": "12:45 PM",
-   "title": "Blend Batch 1 Maple Hill aji verde + cut Tue spears",
-   "step": "Blend aji verde for Tue–Thu lunches; portion into small glass jars. Slice 1 English cucumber + 1 red bell pepper into spears for tonight's car dinner & Wendy's bowl.",
+   "t": "12:30 PM",
+   "title": "Pack adult lunches",
+   "step": "Add cooled chicken to S1–S5. S1–S3 → FRIDGE; S4–S5 → FREEZER. Wash the two rice sheet pans. Label containers 'cooked 1/3'.",
    "details": []
   },
   {
-   "t": "1:05 PM",
-   "title": "Box 9 'fire' lunches & store rice",
-   "step": "Portion rice (Rory 120 g / Wendy 150 g), cooled chicken (200 g / 180 g) and 100 g frozen peas & carrots into 9 glass/stainless containers. Label with day, grams & 'cooked 12/29'. Tue–Thu → FRIDGE; Fri–Sat → FREEZER. Box dinner rice: Tue (390 g, FRIDGE), Wed (350 g, FRIDGE), Sun (350 g, FREEZER).",
+   "t": "12:50 PM",
+   "title": "Make sauces & slaw prep",
+   "step": "Mix honey-Dijon sauce Batch 1 and Wendy's Tuesday tzatziki. Shred and cut Tuesday's slaw vegetables; store all in small glass jars in the fridge.",
    "details": []
   },
   {
-   "t": "1:45 PM",
-   "title": "Kitchen reset & break",
-   "step": "Wash blender, sheet pans and air-fryer basket while the chuck roast finishes braising.",
+   "t": "1:20 PM",
+   "title": "Mix Greek meatballs",
+   "step": "Bloom gelatin, mix 2 lb beef with the meatball ingredients, roll about 40 meatballs onto parchment-lined tray 3, and refrigerate.",
+   "details": []
+  },
+  {
+   "t": "1:50 PM",
+   "title": "Cut carrots & sweet potatoes",
+   "step": "Cut 550 g carrots and 180 g Chloe sweet potatoes; season and refrigerate separately in glass bowls. Wash up and take a short break.",
+   "details": []
+  },
+  {
+   "t": "2:30 PM",
+   "title": "Shred & reduce chuck",
+   "step": "Check chuck for 200–205°F and easy shredding; remove from oven. Set oven to 425°F. Shred beef and reduce juices 8–10 min.",
+   "details": []
+  },
+  {
+   "t": "2:45 PM",
+   "title": "Roast shawarma & meatballs",
+   "step": "At 425°F: trays 1 and 2 shawarma chicken (22–28 min, to 175°F); tray 3 meatballs (16–18 min, to 160°F).",
    "details": []
   },
   {
    "t": "3:00 PM",
-   "title": "Shred chuck roast & pack Wed Chloe jar + Tue car jars",
-   "step": "Pull chuck at 3:00 PM (shreds easily ~200–205°F); simmer uncovered 5–8 min if thin. Pack Chloe's Wed container (70 g beef + 100 g rice, FRIDGE). Before leaving for dance, preheat steel thermal jars, pack steaming rice + beef for Rory & Chloe, and leave Wendy's portion ready at home.",
+   "title": "Pack chuck",
+   "step": "Pack cooled chuck into G6 and G2 (FRIDGE) and G9 (FREEZER).",
+   "details": []
+  },
+  {
+   "t": "3:15 PM",
+   "title": "Remove meatballs & chicken; roast vegetables",
+   "step": "Transfer cooked meatballs and chicken to clean stainless bowls. Wash or replace parchment on trays; put carrots on tray 1 and Chloe's sweet potatoes on tray 2. Roast at 425°F for 25–30 min.",
+   "details": []
+  },
+  {
+   "t": "3:35 PM",
+   "title": "Pack meatballs & shawarma",
+   "step": "Wendy's 170 g meatballs → G2 FRIDGE. G8 meatballs, G7 Thursday shawarma and G10 Wendy Friday shawarma → FREEZER.",
+   "details": []
+  },
+  {
+   "t": "3:45 PM",
+   "title": "Cool & pack roasted vegetables",
+   "step": "Turn off oven. Cool carrots and sweet potatoes 15–20 min. Add 340 g carrots to G1 FRIDGE; store spare carrots and Chloe's sweet potatoes in small glass jars.",
+   "details": []
+  },
+  {
+   "t": "4:15 PM",
+   "title": "Final check",
+   "step": "Confirm all 15 containers are labeled and stored: Mon Jan 4–Wed Jan 6 in fridge; Thu Jan 7 onward frozen. Done at 4:15 PM ET.",
    "details": []
   }
  ],
- "prepNote": "Tue Dec 29 batch cook (after Mon Dec 28 drive home from Sevierville): chuck in by 11:00 AM, rice, 5 lb air-chilled lunch chicken, 6 Creami pints, Batch 1 aji verde and 9 'fire' boxes done by 1:45 PM; shred chuck at 3:00 PM for Tue car jars.",
+ "prepNote": "Sunday Jan 3, 2027 batch cook, 10:00 AM–4:15 PM ET: citrus-garlic chuck, bone broth rice, cumin-lime lunch chicken, shawarma chicken, Greek meatballs, roasted vegetables and 6 Creami pints.",
  "grocery": [
   {
    "section": "Meat & seafood",
    "items": [
-    "Organic AIR-CHILLED boneless skinless chicken breasts (WF 'Organic Chicken Breast Air-Chilled Boneless-Skinless'; cart only a listing that says air-chilled), 5 lb (Tue lunch chicken: 9 'fire' boxes (Rory 5 + Wendy 4)) [Whole Foods (Amazon)] → $44.95",
-    "Organic AIR-CHILLED boneless skinless chicken thighs (WF organic air-chilled tray), 2 lb (Fri Peruvian chicken thighs (fridge on arrival)) [Whole Foods (Amazon)] → $15.98",
-    "Grass-fed, grass-finished chuck roast, 3.5 lb (Tue apple-ginger roast + car jars + Wendy bowl + Chloe Wed (fridge)) → $41.97",
-    "Wild-caught sockeye salmon, 1.5 lb (Wed Honey-Dijon dill salmon (fridge Tue AM for Wed)) → $26.24",
-    "Grass-fed, grass-finished top sirloin steak, 1.5 lb (Thu NYE steak night (freeze on arrival, thaw Wed night)) → $29.99",
-    "Organic grass-fed ground beef 93% lean, 2 lb (Sun bulgogi beef bowls (freeze on arrival, thaw Fri night)) → $21.98",
-    "Organic grass-fed uncured beef hot dogs (10–12 oz pack), 1 pack (Chloe Thu lunch (freeze leftover links for future weeks)) → $7.99",
-    "Bell & Evans organic breaded chicken nuggets (12 oz, frozen), 1 bag (Chloe Tue lunch. Check off if a bag is in the freezer) [Whole Foods (Amazon)] → $8.99"
+    "Organic AIR-CHILLED boneless skinless chicken breasts (cart only a listing that says air-chilled), 5 lb (Cumin-lime lunch chicken: Rory 5 + Wendy 4 lunches) [Whole Foods (Amazon)] → $44.95",
+    "Organic AIR-CHILLED boneless skinless chicken thighs (cart only a listing that says air-chilled), 2.25 lb (Thu shawarma + Wendy Fri lunch; cook Sunday) [Whole Foods (Amazon)] → $17.98",
+    "Grass-fed, grass-finished chuck roast (confirm grass-finished on label), 3 lb (Mon dinner + Tue car dinner + Chloe Tue lunch) → $35.97",
+    "Wild-caught frozen sockeye salmon, 2 lb pack, 1 pack (2 lb) (Wed miso-honey-ginger salmon (700 g) + Chloe Thu lunch; extra frozen) → $34.98",
+    "Grass-fed, grass-finished top sirloin steak (confirm grass-finished on label), 1.5 lb (Fri steak night (freeze on arrival, thaw Thu night)) → $29.99",
+    "Organic grass-fed, grass-finished ground beef 93% lean (confirm grass-finished on label), 2 lb (Greek meatballs: Wendy Tue + Sun Jan 10) → $21.98",
+    "Bell & Evans organic breaded chicken nuggets (12 oz, frozen), 1 bag (Chloe Mon lunch. Check off if a bag is in the freezer) [Whole Foods (Amazon)] → $8.99"
    ]
   },
   {
    "section": "Eggs & dairy",
    "items": [
-    "OrgaNICK Pastures Corn & Soy Feed Free pasture-raised organic eggs, 12 ct (in store), 2 dozen (Breakfasts, Wendy Tue egg, Sun bulgogi eggs) → $15.98",
-    "Maple Hill organic whole-milk Greek yogurt, plain, 16 oz (for cooking & Creami), 4 tubs (6 Creami pints (1,020 g) + aji verde Batches 1 & 2 (425 g)) [Publix (Instacart)] → $29.64",
-    "Maple Hill organic whole-milk Greek yogurt, plain, 16 oz (Rory's daily breakfast + 3 PM snack), 6 tubs (~426 g/day Tue–Sun. Check off any tubs already in fridge) [Publix (Instacart)] → $44.46",
-    "Maple Hill organic whole-milk Greek yogurt, plain, 16 oz (Wendy's bowls + nursing snacks), 2 tubs (Wendy's breakfast bowls + nursing snacks) [Publix (Instacart)] → $14.82",
-    "Organic low-fat cottage cheese, 16 oz, 2 tubs (Creami pints (530 g). Check off if you have 2 tubs) → $9.58",
-    "Organic Valley Grassmilk whole milk, 59 oz, 1 (Creami bases (330 g) + re-spins. Check off if half full) → $7.29",
-    "Organic Valley grated parmesan, 4 oz, 1 (Aji verde (40 g) + Chloe Thu pasta. Check off if ≥ 60 g left) → $6.49",
-    "Organic grass-fed butter (Kerrygold or Organic Valley, 8 oz), 1 (Chloe Thu buttered pasta + breakfasts. Check off if on hand) → $5.49"
+    "OrgaNICK Pastures Corn & Soy Feed Free Regeneratively Farmed Pasture-Raised Organic Large Brown Eggs, 12 ct clear carton (in store), 3 dozen (Breakfasts + Greek meatballs (2) + Wendy Tue (1) + Chloe Wed lunch (2)) → $23.97",
+    "Maple Hill organic whole-milk Greek yogurt, plain, 16 oz (for cooking & Creami), 4 tubs (6 Creami pints (1,020 g) + lunch sauces, toum, tzatziki, Chloe dip (520 g)) [Publix (Instacart)] → $30.52",
+    "Maple Hill organic whole-milk Greek yogurt, plain, 16 oz (Rory's daily breakfast + 3 PM snack), 7 tubs (~426 g/day Mon–Sun. Check off any tubs already in fridge) [Publix (Instacart)] → $53.41",
+    "Maple Hill organic whole-milk Greek yogurt, plain, 16 oz (Wendy's bowls + nursing snacks), 2 tubs (Wendy's breakfast bowls + nursing snacks) [Publix (Instacart)] → $15.26",
+    "Organic grass-fed cottage cheese, 16 oz, 2 tubs (Creami pints (510 g). Check off if on hand) → $9.58",
+    "Organic Valley Grassmilk whole milk, 59 oz, 1 (Creami bases (340 g) + re-spins. Check off if half full) → $7.29",
+    "Organic grass-fed grated parmesan, 4 oz (Organic Valley), 1 (Meatballs (25 g) + Fri asparagus (10 g) + Chloe Thu pasta (5 g)) → $6.49",
+    "Organic grass-fed butter (8 oz), 1 (Chloe Thu pasta + breakfasts. Check off if on hand) → $5.49"
    ]
   },
   {
    "section": "Organic vegetables",
    "items": [
-    "Organic frozen peas and carrots, 16 oz, 3 bags (9 'fire' lunches (900 g) + Chloe Thu (50 g)) → $9.00",
-    "Organic Yukon Gold potatoes, 3 lb bag, 2 bags (Thu steak night (650 g) + Fri Peruvian (650 g) + Chloe Tue wedges (180 g)) → $10.98",
-    "Organic sugar snap peas, 16 oz, 1 bag (Wed lemon-garlic snap peas) → $4.99",
-    "Organic green beans, 16 oz, 1 bag (Thu lemon-garlic green beans) → $3.00",
-    "Organic broccoli crowns, 1 lb (Fri lemon-garlic roasted broccoli) → $3.49",
-    "Organic English cucumbers, 2 (Tue spears (1) + Chloe Wed coins + Sun smashed cucumber salad (1)) → $5.58",
-    "Organic red bell pepper, 1 (Tue car-dinner spears) → $2.49",
-    "Organic yellow onion, 1 (Tue apple-ginger chuck roast) → $1.29",
-    "Organic garlic, 2 heads (Roast, salmon, chimichurri, Peruvian, bulgogi, aji verde, veggies) → $2.50",
-    "Organic fresh ginger root, 1 piece (Tue chuck roast (10 g) + Sun bulgogi (8 g)) → $1.50",
-    "Organic fresh cilantro, 2 bunches (Aji verde Batches 1 & 2 (75 g) + Thu chimichurri (15 g)) → $3.98",
-    "Organic fresh flat-leaf parsley, 1 bunch (Thu chimichurri (30 g)) → $2.49",
-    "Organic fresh dill, 1 clam/bunch (Wed Honey-Dijon dill salmon) → $2.99",
-    "Organic green onions, 1 bunch (Wendy Tue bowl + Sun bulgogi bowls) → $1.49",
-    "Organic lemons, 4 (Lunch chicken, salmon, broccoli, green beans, snap peas) → $3.96",
-    "Organic limes, 4 (Aji verde Batches 1 & 2 + Fri Peruvian marinade) → $2.76",
-    "Organic jalapeño, 1 (Rory heat on the side (optional)) → $0.50"
+    "Organic frozen peas and carrots, 16 oz, 3 bags (Adult lunches (1,000 g) + Chloe Wed and Thu (100 g)) → $9.00",
+    "Organic sweet potatoes, 2.5 lb (Fri steak night (700 g) + Chloe Mon lunch (180 g)) → $6.23",
+    "Organic carrots, 2 lb bag, 1 bag (Mon roasted carrots (550 g) + Tue slaw (130 g)) → $2.99",
+    "Organic broccoli crowns, 1 lb (Wed ginger-tamari broccoli) → $3.49",
+    "Organic asparagus, 1 lb (Fri garlic-lemon parmesan asparagus) → $4.99",
+    "Organic zucchini, 2 (Sun Jan 10 zucchini and red peppers) → $2.34",
+    "Organic red bell pepper, 1 (Sun Jan 10 zucchini and red peppers) → $2.49",
+    "Organic English cucumbers, 2 (Tue slaw + Thu salad + tzatziki + Chloe lunches) → $5.58",
+    "Organic cherry tomatoes, 10 oz, 1 (Thu sumac tomato-cucumber salad) → $3.99",
+    "Organic baby spinach, 5 oz, 2 (Wendy Tue garlic-lemon spinach (180 g)) → $6.98",
+    "Organic yellow onions, 2 (Chuck (150 g) + shawarma (50 g) + meatballs (60 g)) → $2.58",
+    "Organic red onion, 1 (Thu sumac salad (20 g)) → $1.49",
+    "Organic garlic, 2 heads (Roast, chicken, meatballs, salmon, sauces, vegetables) → $2.50",
+    "Organic fresh ginger root, 1 piece (Wed salmon + broccoli (16 g)) → $1.50",
+    "Organic fresh flat-leaf parsley, 2 bunches (Slaw, shawarma, salad, meatballs, chimichurri) → $4.98",
+    "Organic fresh cilantro, 1 bunch (Fri chimichurri (15 g)) → $1.99",
+    "Organic fresh dill, 1 bunch (Tzatziki (5 g)) → $2.99",
+    "Organic lemons, 4 (Shawarma, sauces, salad, asparagus, vegetables) → $3.96",
+    "Organic limes, 4 (Chuck roast + lunch chicken) → $2.76",
+    "Organic oranges, 2 (Chuck roast (100 g juice)) → $2.50"
    ]
   },
   {
    "section": "Organic fruit",
    "items": [
-    "Organic Honeycrisp or Fuji apples, 3 lb bag, 1 bag (Tue chuck roast (1) + Sun bulgogi (½) + Chloe lunches & family snacks) → $7.99",
-    "Organic fresh mangoes, 4 (Weekly fruit haul + Chloe Wed lunch + Wendy bowls) → $9.96",
-    "Organic kiwis, 1 lb, 1 clam (Weekly fruit haul + Chloe Tue lunch) → $5.99",
-    "Organic strawberries, 1 lb, 2 clams (Weekly fruit haul + Rory/Wendy yogurt bowls + Chloe Wed) → $11.98",
-    "Organic blueberries, 12 oz, 1 clam (Weekly fruit haul + breakfasts + Chloe Thu) → $5.99",
-    "Organic frozen mango chunks, 16 oz, 1 bag (Pure Mango Creami pint (160 g)) → $4.99",
-    "Organic frozen raspberries, 12 oz, 1 bag (Raspberry-Honey Swirl Creami pint (130 g)) → $4.99"
+    "Organic Honeycrisp or Fuji apples, 3 lb bag, 1 bag (Weekly fruit haul + Chloe Tue car dinner) → $7.99",
+    "Organic pears, 4 (Weekly fruit haul + Chloe Mon lunch) → $7.96",
+    "Organic bananas, 6 (Weekly fruit haul + breakfasts) → $2.40",
+    "Organic mandarins, 3 lb bag, 1 bag (Weekly fruit haul + Chloe Wed lunch) → $5.99",
+    "Organic strawberries, 1 lb, 2 clams (Weekly fruit haul + Chloe Tue lunch + strawberry Creami) → $11.98",
+    "Organic blueberries, 12 oz, 1 clam (Weekly fruit haul + Chloe Thu lunch + breakfasts) → $5.99",
+    "Organic kiwis, 1 lb, 1 clam (Weekly fruit haul + breakfasts) → $5.99",
+    "Organic fresh mangoes, 3 (Weekly fruit haul + Wendy bowls) → $7.47",
+    "Organic frozen mango chunks, 16 oz, 1 bag (Pure Mango Creami pint (160 g)) → $4.99"
    ]
   },
   {
    "section": "Pantry & house staples",
    "items": [
-    "Organic chicken bone broth, 32 oz carton, 2 cartons (Batch jasmine rice (6 cups) + veggie steam-sautés) → $11.98",
-    "Organic beef bone broth, 32 oz carton, 1 carton (Tue chuck roast (2 cups) + Sun bulgogi (½ cup)) → $5.99",
-    "Organic white jasmine rice, 2 lb bag, 1 bag (Tue batch rice (1,000 g). Check off if ≥ 5 cups on hand) → $5.99",
-    "Organic pasta (penne or fusilli, 16 oz), 1 box (Chloe Thu lunch. Check off if on hand) → $3.49",
-    "Organic raw honey, 16 oz, 1 jar (6 Creami pints (~140 g) + roast, salmon, bulgogi, yogurt bowls. Check off if jar is full) → $9.99",
+    "Organic chicken bone broth, 32 oz carton, 3 cartons (Rice (2,088 g) + vegetables + reheating) → $17.97",
+    "Organic beef bone broth, 32 oz carton, 1 carton (Chuck roast (400 g) + meatballs (45 g)) → $5.99",
+    "Organic white jasmine rice, 2 lb bag, 2 bags (Batch rice (1,450 g). Check off if ≥ 1,450 g on hand) → $11.98",
+    "Organic pasta (fusilli, 16 oz), 1 box (Chloe Thu lunch (45 g). Check off if on hand) → $3.49",
+    "Organic raw honey, 16 oz, 1 jar (6 Creami pints (135 g) + roast, salmon, sauces, sides. Check off if jar is full) → $9.99",
     "Noble Origins vanilla beef isolate + Equip chocolate PB protein, check stock (Creami pints (48 g Noble + 64 g Equip). Check off if stocked) [Online / check-off] (unpriced)"
    ]
   },
   {
    "section": "Pantry — on hand (don't buy)",
    "items": [
-    "Grass-fed unflavored gelatin (17 g total: 10 g chuck roast + 7 g bulgogi)",
-    "Organic low-sodium tamari, apple cider vinegar, red wine vinegar, rice vinegar",
+    "Grass-fed unflavored gelatin (18 g total: 10 g chuck roast + 8 g meatballs)",
+    "Organic rolled oats (40 g), organic low-sodium tamari, organic red wine vinegar",
+    "Organic tomato paste, organic white miso, organic Dijon mustard",
     "Toasted sesame oil, extra-virgin olive oil, avocado oil spray",
-    "Organic tomato paste, white miso, organic Dijon mustard, honey mustard",
-    "Organic cocoa powder, vanilla extract, kosher salt, black pepper, sesame seeds",
-    "Spices: cumin, smoked paprika, dried oregano, garlic powder, onion powder",
-    "Chili crisp / hot sauce (Rory's heat on the side)"
+    "Organic cocoa powder, vanilla extract, kosher salt, black pepper",
+    "Spices: cumin, smoked paprika, dried oregano, ground sumac, turmeric, cinnamon, garlic powder, onion powder",
+    "Organic bread for Chloe and Wendy breakfasts",
+    "Chili crisp / hot sauce / red pepper flakes (Rory's heat on the side)"
    ]
   }
  ],
@@ -1377,24 +1607,120 @@
    "protein": 27.5,
    "carbs": 5.3,
    "fat": 8.2
+  },
+  "j4_citrus": {
+   "name": "Mild citrus-garlic shredded chuck with juices (grass-fed, gelatin)",
+   "cal": 205,
+   "protein": 26.5,
+   "carbs": 2.5,
+   "fat": 10.2
+  },
+  "j4_carrots": {
+   "name": "Honey-cumin roasted carrots",
+   "cal": 48,
+   "protein": 1.0,
+   "carbs": 10.5,
+   "fat": 0.4
+  },
+  "j4_slaw": {
+   "name": "Honey-lemon carrot-cucumber slaw",
+   "cal": 30,
+   "protein": 0.8,
+   "carbs": 6.5,
+   "fat": 0.1
+  },
+  "j4_spin": {
+   "name": "Garlic-lemon butter-free wilted spinach",
+   "cal": 23,
+   "protein": 2.9,
+   "carbs": 3.6,
+   "fat": 0.4
+  },
+  "j4_broc": {
+   "name": "Ginger-tamari broccoli",
+   "cal": 40,
+   "protein": 2.8,
+   "carbs": 6.5,
+   "fat": 1.0
+  },
+  "j4_shawarma": {
+   "name": "Mild shawarma chicken thighs",
+   "cal": 190,
+   "protein": 25.5,
+   "carbs": 2.5,
+   "fat": 8.5
+  },
+  "j4_sweet": {
+   "name": "Cinnamon-paprika oven roasted sweet potatoes",
+   "cal": 90,
+   "protein": 2.0,
+   "carbs": 20.7,
+   "fat": 0.2
+  },
+  "j4_zup": {
+   "name": "Garlic-oregano zucchini and red peppers",
+   "cal": 28,
+   "protein": 1.3,
+   "carbs": 4.8,
+   "fat": 0.5
+  },
+  "j4_lunch": {
+   "name": "Cumin-lime chicken breast",
+   "cal": 165,
+   "protein": 31.0,
+   "carbs": 0.5,
+   "fat": 3.6
+  },
+  "j4_dijon": {
+   "name": "Honey-Dijon Maple Hill yogurt sauce",
+   "cal": 99,
+   "protein": 8.3,
+   "carbs": 8.0,
+   "fat": 3.8
+  },
+  "j4_aspar": {
+   "name": "Garlic-lemon roasted asparagus with parmesan",
+   "cal": 32,
+   "protein": 3.0,
+   "carbs": 4.3,
+   "fat": 1.0
   }
  },
- "lunchIntro": "Mon Dec 28 is travel home; Tue–Thu packed in Chloe's plastic-free kit (preheated 12 oz LunchBots steel thermal jar + steel bento + stainless rainbow flatware; serve right on a plate if winter break!). Only 1 chicken lunch this week (Tue nuggets); Wed & Thu are beef.",
- "prepIntro": "Moved from Sunday to Tuesday Dec 29 because checkout from Sevierville, TN is Monday Dec 28. Schedule delivery for Mon Dec 28 evening or Tue Dec 29 morning (8–10 AM). Start 10:30 AM (~2½ hrs hands-on); chuck shreds at 3:00 PM ready for Tuesday's car dinner!",
+ "lunchIntro": "Monday Jan 4 – Thursday Jan 7, packed in Chloe's plastic-free kit: preheated 12 oz LunchBots steel thermal jar + steel bento + stainless flatware. Four different proteins: chicken nuggets, beef, eggs and wild salmon. Each lunch has a starch and fruit on the side.",
+ "prepIntro": "Sunday Jan 3, 2027, 10:00 AM–4:15 PM ET. Schedule grocery delivery for Saturday Jan 2 or Friday Jan 1. The chuck braises hands-off for 4 hours while rice, lunch chicken and desserts are prepared; all three 18 × 13 in half-sheet pans are used for the afternoon roast.",
  "prepSafety": [
-  "Safe temps: chicken breast 165°F (thighs best at 175°F); ground beef 160°F; wild sockeye 145°F; sirloin 130–135°F medium-rare (USDA 145°F; Chloe's piece 145°F); chuck shreds at ~200–205°F; reheated leftovers 165°F. Bell & Evans nuggets are sold raw — cook to 170°F.",
-  "Cool fast: spread rice thin on sheet pans; all cooked food into fridge/freezer within 1–2 hours (rice within 1 hour).",
-  "Fridge = eaten Tue–Thu (Rory + Wendy Tue–Thu boxes, Chloe Wed beef, Tue & Wed dinner rice, Batch 1 aji verde). Freezer = Fri onward (Rory Fri–Sat boxes, Wendy Fri box, Sun dinner rice). Blend Batch 2 aji verde fresh Thu night.",
-  "Thermal jars: preheat with boiling water 5–10 min, pack at 165°F, eat within 4 hours. Reheat once only in glass or stainless (no plastic touching food). Label containers with dish, day, grams and 'cooked 12/29'."
+  "Safe temps: chicken breast 165°F; thighs 175°F; ground beef and meatballs 160°F; sockeye 145°F; steak 145°F with at least 3 min rest; chuck shreds around 200–205°F; reheated leftovers 165°F. Bell & Evans nuggets are raw: cook to 170°F.",
+  "Cool fast: spread rice thin; refrigerate rice within 1 hour and other cooked food within 2 hours.",
+  "FRIDGE on Sunday Jan 3: meals for Mon Jan 4–Wed Jan 6. FREEZER on Sunday Jan 3: meals for Thu Jan 7–Sun Jan 10.",
+  "Thermal jars: preheat with boiling water 5–10 min, empty, pack at 165°F and eat within 4 hours. Reheat leftovers only once.",
+  "Use glass, stainless steel, parchment and ceramic; no plastic wrap or plastic containers touching food. Never microwave steel.",
+  "Container map:",
+  "S1 steel — FRIDGE Mon lunches: Rory 170 g chicken + 150 g rice; Wendy 180 g chicken + 150 g rice (650 g).",
+  "S2 steel — FRIDGE Tue lunches: same split (650 g).",
+  "S3 steel — FRIDGE Wed lunches: same split (650 g).",
+  "S4 steel — FREEZER Thu lunches: same split (650 g).",
+  "S5 steel — FREEZER Fri Rory lunch: 170 g chicken + 150 g rice (320 g).",
+  "G1 glass — FRIDGE Mon dinner: 420 g rice + 340 g carrots (760 g).",
+  "G2 glass — FRIDGE Tue: 500 g rice + Wendy 170 g meatballs + Chloe lunch 70 g beef and 10 g juices (750 g).",
+  "G3 glass — FRIDGE Wed: 490 g rice + ~190 g buffer rice (use buffer by Wed).",
+  "G4 glass — FREEZER Thu dinner rice 380 g + Wendy Fri lunch rice 150 g (530 g).",
+  "G5 glass — FREEZER Sun Jan 10 dinner rice (380 g).",
+  "G6 glass — FRIDGE citrus-garlic beef for Mon + Tue dinners: 640 g beef + 70 g juices (710 g).",
+  "G7 glass — FREEZER Thu shawarma chicken (470 g).",
+  "G8 glass — FREEZER Sun Jan 10 meatballs 445 g + ~235 g spare (680 g).",
+  "G9 glass — FREEZER spare citrus-garlic beef ~170 g + 20 g juices (Saturday lunch).",
+  "G10 glass — FREEZER Wendy Fri lunch shawarma 180 g + ~50 g spare.",
+  "Sauces and Chloe's small extras go in existing small glass jars. Peas and carrots stay in the freezer until each lunch is assembled."
  ],
  "prepThaw": [
-  "Tue Dec 29 morning (delivery): FREEZE sirloin (1.5 lb), ground beef (2 lb) and Bell & Evans nuggets; FRIDGE chuck roast (3.5 lb), chicken breasts (5 lb), chicken thighs (2 lb) and wild sockeye salmon (1.5 lb — ready for Wed).",
-  "Wed night: move 1.5 lb grass-fed top sirloin → FRIDGE (for Thu NYE steak night).",
-  "Thu night: marinate 2 lb air-chilled chicken thighs in Peruvian marinade (for Fri); blend Batch 2 Maple Hill aji verde (for Fri dinner + Fri/Sat lunches); move Rory + Wendy Fri lunch boxes → FRIDGE.",
-  "Fri night: move 2 lb grass-fed 93% ground beef + 350 g frozen Sunday bone broth rice → FRIDGE (for Sun bulgogi bowls); move Rory's Sat lunch box → FRIDGE.",
-  "Saturday: standing night out; lunch is Rory's Sat 'fire' box + leftovers."
+  "On delivery (Fri Jan 1 or Sat Jan 2): FREEZE sirloin and sockeye salmon (keep the unused 207 g salmon frozen for later); FRIDGE chuck roast, ground beef and both kinds of chicken. Keep Bell & Evans nuggets frozen.",
+  "Mon Jan 4 night: thaw 700 g sockeye in the FRIDGE for Wednesday.",
+  "Wed Jan 6 night: FREEZER → FRIDGE: S4 Thursday lunches, G4 Thursday rice + Wendy Friday lunch rice, G7 Thursday shawarma. Make lunch sauce Batch 2.",
+  "Thu Jan 7 night: FREEZER → FRIDGE: S5 Rory Friday lunch, G10 Wendy Friday shawarma, and Friday sirloin.",
+  "Fri Jan 8 night: FREEZER → FRIDGE: G9 spare beef for Saturday lunch.",
+  "Sat Jan 9 night: FREEZER → FRIDGE: G5 Sunday rice and G8 Sunday meatballs. Saturday night out: no dinner prep."
  ],
- "groceryNote": "Schedule delivery for Mon Dec 28 evening or Tue Dec 29 morning (8–10 AM) — Sprouts + Whole Foods (Amazon) + Publix (Instacart for Maple Hill). Check off anything we already have in Todoist > Home & Family > Thursday Order; only open items get ordered. Nothing is ordered until Rory approves.",
+ "groceryNote": "Schedule delivery for Fri Jan 1 or Sat Jan 2, 2027 — Sprouts + Whole Foods (Amazon) + Publix (Instacart for Maple Hill only). Check off anything we already have in Todoist > Home & Family > Thursday Order; only open items get ordered. Nothing is ordered until Rory approves.",
  "nuggets": {
   "name": "Bell & Evans Organic Breaded Chicken Nuggets, 12 oz (frozen)",
   "why": "Air-chilled, organic, 100% whole breast pieces (not formed), no fillers, gluten-free corn breading. Flash-fried only ~30 seconds in organic expeller-pressed soybean oil to set the breading. They're sold uncooked, so you cook them; you don't just reheat them.",
@@ -1402,7 +1728,7 @@
   "url": "https://www.wholefoodsmarket.com/grocery/product/bell-evans-bell-evans-organic-chicken-nugget-12-oz-b07814by33",
   "backup": "Sprouts backup: Perdue Simply Smart Organics Gluten-Free Breaded Chicken Breast Nuggets, 22 oz, $11.99 (fully cooked; not air-chilled) https://shop.sprouts.com/store/sprouts/products/17727210-perdue-s-breaded-chicken-breast-nuggets-gluten-free-1-38-lb"
  },
- "prepTitle": "Tuesday prep",
- "prepSubtitle": "Tue Dec 29 batch cook (post-Sevierville drive) · check off as you go",
- "creamiNote": "Blend Tuesday · freeze ~24h · spin from Wednesday night."
+ "prepTitle": "Sunday prep",
+ "prepSubtitle": "Sun Jan 3, 2027 batch cook · check off as you go",
+ "creamiNote": "Blend Sunday Jan 3 · freeze ~24 h · spin from Monday Jan 4."
 }
